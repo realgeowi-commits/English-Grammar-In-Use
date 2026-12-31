@@ -1,0 +1,125 @@
+{
+  "entities": {
+    "UserProfile": {
+      "title": "UserProfile",
+      "description": "Profil pengguna dan preferensi tampilan/pengingat yang tersinkronisasi per akun Google.",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string", "description": "Firebase Auth UID pemilik dokumen." },
+        "displayName": { "type": "string", "description": "Nama lengkap pengguna (1-80 karakter)." },
+        "username": { "type": "string", "description": "Username unik tampilan (1-40 karakter)." },
+        "email": { "type": "string", "description": "Alamat email Google pengguna." },
+        "avatarPresetId": { "type": "string", "description": "ID preset avatar kurasi." },
+        "photoUrl": { "type": "string", "description": "URL foto profil Google atau URI." },
+        "streakDays": { "type": "integer", "description": "Jumlah hari belajar beruntun." },
+        "lastStudyDate": { "type": "string", "description": "Tanggal belajar terakhir (yyyy-MM-dd)." },
+        "themeMode": { "type": "string", "enum": ["LIGHT", "DARK", "SYSTEM"] },
+        "backgroundPreset": { "type": "string", "description": "ID background belajar terpilih." },
+        "scrimOpacity": { "type": "number", "description": "Transparansi overlay keterbacaan (0.0-1.0)." },
+        "reminderEnabled": { "type": "boolean", "description": "Status pengingat belajar harian." },
+        "reminderHour": { "type": "integer", "description": "Jam pengingat (0-23)." },
+        "reminderMinute": { "type": "integer", "description": "Menit pengingat (0-59)." },
+        "streakSaverEnabled": { "type": "boolean", "description": "Status pengingat penyelamat streak malam hari." },
+        "streakSaverHour": { "type": "integer", "description": "Jam pengingat penyelamat streak (0-23)." },
+        "streakSaverMinute": { "type": "integer", "description": "Menit pengingat penyelamat streak (0-59)." },
+        "hearts": { "type": "integer", "description": "Jumlah sisa hati saat ini (0-5)." },
+        "lastHeartRegenMillis": { "type": "integer", "description": "Timestamp epoch millis anchor regenerasi hati." },
+        "unlimitedHeartsUntilMillis": { "type": "integer", "description": "Timestamp epoch millis akhir masa Unlimited Hearts." },
+        "coins": { "type": "integer", "description": "Saldo koin belajar pengguna." },
+        "gems": { "type": "integer", "description": "Saldo gems hadiah unit & streak." },
+        "streakFreezeCount": { "type": "integer", "description": "Jumlah stok Streak Freeze (maks 2)." },
+        "doubleCoinsCount": { "type": "integer", "description": "Jumlah stok booster Double Coins 2x." },
+        "fiftyFiftyCount": { "type": "integer", "description": "Jumlah stok booster 50:50 Hint." },
+        "secondChanceCount": { "type": "integer", "description": "Jumlah stok booster Second Chance." },
+        "grammarHintCount": { "type": "integer", "description": "Jumlah stok booster Grammar Hint." },
+        "activeStudyDates": { "type": "array", "description": "Daftar tanggal aktif belajar (yyyy-MM-dd, maks 60)." },
+        "frozenDates": { "type": "array", "description": "Daftar tanggal dilindungi Streak Freeze (yyyy-MM-dd, maks 30)." },
+        "lastDailyBonusDate": { "type": "string", "description": "Tanggal klaim bonus harian terakhir (yyyy-MM-dd)." },
+        "dailyClaimDates": { "type": "object", "description": "Peta tanggal klaim terakhir (yyyy-MM-dd) per ID paket bonus/top-up harian." },
+        "uiClickSoundEnabled": { "type": "boolean", "description": "Status efek suara ketukan tombol UI." },
+        "quizRewardSoundEnabled": { "type": "boolean", "description": "Status efek suara umpan balik kuis, streak, dan toko." },
+        "visualAnimationsEnabled": { "type": "boolean", "description": "Status animasi interaktif (bounce, shake, transisi)." },
+        "hapticFeedbackEnabled": { "type": "boolean", "description": "Status getaran sentuhan (haptic feedback)." },
+        "createdAt": { "type": "string", "format": "date-time", "description": "Diisi dengan FieldValue.serverTimestamp()." },
+        "updatedAt": { "type": "string", "format": "date-time", "description": "Diisi dengan FieldValue.serverTimestamp()." }
+      },
+      "required": ["userId", "displayName", "username", "avatarPresetId", "createdAt", "updatedAt"]
+    },
+    "UnitProgress": {
+      "title": "UnitProgress",
+      "description": "Kemajuan dan skor terbaik per buku dan unit.",
+      "type": "object",
+      "properties": {
+        "bookId": { "type": "string", "description": "ID buku sumber materi." },
+        "unitNumber": { "type": "integer", "description": "Nomor unit (1-500)." },
+        "bestScore": { "type": "integer", "description": "Skor persentase terbaik (0-100)." },
+        "lastScore": { "type": "integer", "description": "Skor percobaan terakhir (0-100)." },
+        "attemptsCount": { "type": "integer", "description": "Total percobaan kuis unit." },
+        "totalQuestions": { "type": "integer", "description": "Jumlah soal pada percobaan terakhir." },
+        "mastered": { "type": "boolean", "description": "True jika unit sudah dikuasai (skor >= 80%)." },
+        "lastAttemptAt": { "type": "string", "format": "date-time", "description": "Diisi dengan FieldValue.serverTimestamp()." },
+        "createdAt": { "type": "string", "format": "date-time", "description": "Diisi dengan FieldValue.serverTimestamp()." },
+        "updatedAt": { "type": "string", "format": "date-time", "description": "Diisi dengan FieldValue.serverTimestamp()." }
+      },
+      "required": ["bookId", "unitNumber", "bestScore", "lastScore", "attemptsCount", "mastered", "createdAt", "updatedAt"]
+    },
+    "QuizAttempt": {
+      "title": "QuizAttempt",
+      "description": "Riwayat hasil kuis lengkap beserta daftar jawaban dan pembahasan untuk ulasan serta ekspor ulang.",
+      "type": "object",
+      "properties": {
+        "bookId": { "type": "string" },
+        "bookTitle": { "type": "string" },
+        "unitNumber": { "type": "integer" },
+        "unitTitle": { "type": "string" },
+        "mode": { "type": "string", "enum": ["UNIT_QUIZ", "VOCAB_QUIZ"] },
+        "scorePercent": { "type": "integer" },
+        "correctCount": { "type": "integer" },
+        "totalQuestions": { "type": "integer" },
+        "durationSeconds": { "type": "integer" },
+        "answers": { "type": "array", "description": "Daftar native Map rincian jawaban tiap nomor (maks 100)." },
+        "createdAt": { "type": "string", "format": "date-time", "description": "Diisi dengan FieldValue.serverTimestamp()." }
+      },
+      "required": ["bookId", "bookTitle", "unitNumber", "unitTitle", "mode", "scorePercent", "correctCount", "totalQuestions", "durationSeconds", "answers", "createdAt"]
+    },
+    "VocabularyEntry": {
+      "title": "VocabularyEntry",
+      "description": "Kata atau kalimat sulit tersimpan di Vocabulary Bank milik pengguna.",
+      "type": "object",
+      "properties": {
+        "wordOrPhrase": { "type": "string" },
+        "translationId": { "type": "string" },
+        "contextSentence": { "type": "string" },
+        "grammarNote": { "type": "string" },
+        "partOfSpeech": { "type": "string" },
+        "bookId": { "type": "string" },
+        "bookTitle": { "type": "string" },
+        "unitNumber": { "type": "integer" },
+        "source": { "type": "string", "enum": ["OFFLINE_DICT", "AI_CONTEXT", "USER"] },
+        "mastered": { "type": "boolean" },
+        "correctStreak": { "type": "integer" },
+        "createdAt": { "type": "string", "format": "date-time", "description": "Diisi dengan FieldValue.serverTimestamp()." },
+        "updatedAt": { "type": "string", "format": "date-time", "description": "Diisi dengan FieldValue.serverTimestamp()." }
+      },
+      "required": ["wordOrPhrase", "translationId", "contextSentence", "bookId", "bookTitle", "unitNumber", "source", "mastered", "correctStreak", "createdAt", "updatedAt"]
+    }
+  },
+  "firestore": {
+    "/users/{userId}": {
+      "schema": { "$ref": "#/entities/UserProfile" },
+      "description": "Dokumen profil dan pengaturan pengguna."
+    },
+    "/users/{userId}/unitProgress/{progressDocId}": {
+      "schema": { "$ref": "#/entities/UnitProgress" },
+      "description": "Progres belajar per buku dan unit."
+    },
+    "/users/{userId}/quizAttempts/{attemptId}": {
+      "schema": { "$ref": "#/entities/QuizAttempt" },
+      "description": "Riwayat dan detail pembahasan kuis."
+    },
+    "/users/{userId}/vocabulary/{vocabId}": {
+      "schema": { "$ref": "#/entities/VocabularyEntry" },
+      "description": "Kosakata sulit tersimpan milik pengguna."
+    }
+  }
+}

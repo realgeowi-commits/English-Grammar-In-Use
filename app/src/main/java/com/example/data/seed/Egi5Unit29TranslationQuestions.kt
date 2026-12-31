@@ -1,0 +1,453 @@
+package com.example.data.seed
+
+import com.example.domain.model.QuestionType
+import com.example.domain.model.QuizQuestion
+
+/**
+ * Bank soal Unit 29 (Bagian 2 — Terjemahan) — English Grammar in Use - Fifth Edition, hlm. 58–59 & kunci hlm. 341–342.
+ * may and might 1
+ * Berisi 15 Terjemahan Indonesia → Inggris + 15 Terjemahan Inggris → Indonesia = 30 soal.
+ */
+internal object Egi5Unit29TranslationQuestions {
+
+    private const val BOOK_REF = "English Grammar in Use - Fifth Edition"
+
+    val questions: List<QuizQuestion> = listOf(
+        // --- 15 TRANSLATE ID -> EN ---
+        QuizQuestion(
+            id = "egi5_u29_q31",
+            bookId = SampleDataProvider.BOOK_EGI5,
+            unitNumber = 29,
+            type = QuestionType.TRANSLATE_ID_TO_EN,
+            prompt = "Itu mungkin benar.",
+            hint = "Gunakan 'may be' atau 'might be' (2 kata).",
+            correctAnswer = "It may be true.",
+            acceptedAlternatives = listOf("It might be true."),
+            explanationId = "Gunakan 'may be' / 'might be' untuk kemungkinan saat ini. Sumber: English Grammar in Use - Fifth Edition, hlm. 58.",
+            bookReference = BOOK_REF,
+            pageNumber = "hlm. 58",
+            vocabTags = listOf("may be", "might be", "true")
+        ),
+        QuizQuestion(
+            id = "egi5_u29_q32",
+            bookId = SampleDataProvider.BOOK_EGI5,
+            unitNumber = 29,
+            type = QuestionType.TRANSLATE_ID_TO_EN,
+            prompt = "Dia (perempuan) mungkin tahu.",
+            hint = "Subjek 'She', gunakan 'might' atau 'may'.",
+            correctAnswer = "She might know.",
+            acceptedAlternatives = listOf("She may know."),
+            explanationId = "'may' dan 'might' sama-sama benar untuk kemungkinan sekarang. Sumber: English Grammar in Use - Fifth Edition, hlm. 58.",
+            bookReference = BOOK_REF,
+            pageNumber = "hlm. 58",
+            vocabTags = listOf("might know", "may know")
+        ),
+        QuizQuestion(
+            id = "egi5_u29_q33",
+            bookId = SampleDataProvider.BOOK_EGI5,
+            unitNumber = 29,
+            type = QuestionType.TRANSLATE_ID_TO_EN,
+            prompt = "Itu mungkin tidak benar.",
+            hint = "Bentuk negatif 'may not' atau 'might not'.",
+            correctAnswer = "It may not be true.",
+            acceptedAlternatives = listOf("It might not be true."),
+            explanationId = "Bentuk negatif kemungkinan saat ini adalah 'may not' atau 'might not'. Sumber: English Grammar in Use - Fifth Edition, hlm. 58.",
+            bookReference = BOOK_REF,
+            pageNumber = "hlm. 58",
+            vocabTags = listOf("may not be", "true")
+        ),
+        QuizQuestion(
+            id = "egi5_u29_q34",
+            bookId = SampleDataProvider.BOOK_EGI5,
+            unitNumber = 29,
+            type = QuestionType.TRANSLATE_ID_TO_EN,
+            prompt = "Dia (perempuan) mungkin sedang tertidur.",
+            hint = "Bentuk lampau: 'may have been asleep'.",
+            correctAnswer = "She may have been asleep.",
+            acceptedAlternatives = listOf("She might have been asleep."),
+            explanationId = "Gunakan 'may have been' / 'might have been' untuk kemungkinan di masa lampau. Sumber: English Grammar in Use - Fifth Edition, hlm. 58.",
+            bookReference = BOOK_REF,
+            pageNumber = "hlm. 58",
+            vocabTags = listOf("may have been", "asleep")
+        ),
+        QuizQuestion(
+            id = "egi5_u29_q35",
+            bookId = SampleDataProvider.BOOK_EGI5,
+            unitNumber = 29,
+            type = QuestionType.TRANSLATE_ID_TO_EN,
+            prompt = "Kamu mungkin meninggalkannya di tempat kerja.",
+            hint = "Lampau dengan 'might have left'.",
+            correctAnswer = "You might have left it at work.",
+            acceptedAlternatives = listOf("You may have left it at work."),
+            explanationId = "Gunakan 'might have + V3' ('left') untuk kemungkinan kejadian lampau. Sumber: English Grammar in Use - Fifth Edition, hlm. 58.",
+            bookReference = BOOK_REF,
+            pageNumber = "hlm. 58",
+            vocabTags = listOf("might have left", "at work")
+        ),
+        QuizQuestion(
+            id = "egi5_u29_q36",
+            bookId = SampleDataProvider.BOOK_EGI5,
+            unitNumber = 29,
+            type = QuestionType.TRANSLATE_ID_TO_EN,
+            prompt = "Dia (perempuan) mungkin tidak tahu tentang hal itu.",
+            hint = "Bentuk negatif lampau dengan 'might not have known'.",
+            correctAnswer = "She might not have known about it.",
+            acceptedAlternatives = listOf("She may not have known about it."),
+            explanationId = "Untuk kemungkinan negatif di masa lampau, gunakan 'might not have + V3'. Sumber: English Grammar in Use - Fifth Edition, hlm. 58.",
+            bookReference = BOOK_REF,
+            pageNumber = "hlm. 58",
+            vocabTags = listOf("might not have known", "about it")
+        ),
+        QuizQuestion(
+            id = "egi5_u29_q37",
+            bookId = SampleDataProvider.BOOK_EGI5,
+            unitNumber = 29,
+            type = QuestionType.TRANSLATE_ID_TO_EN,
+            prompt = "Itu cerita yang aneh, tetapi bisa saja benar.",
+            hint = "'strange story', gunakan 'could be true'.",
+            correctAnswer = "It's a strange story, but it could be true.",
+            acceptedAlternatives = listOf(
+                "It is a strange story, but it could be true.",
+                "It's a strange story, but it may be true.",
+                "It's a strange story, but it might be true."
+            ),
+            explanationId = "Dalam kalimat positif, 'could' bermakna mirip dengan 'may/might'. Sumber: English Grammar in Use - Fifth Edition, hlm. 58.",
+            bookReference = BOOK_REF,
+            pageNumber = "hlm. 58",
+            vocabTags = listOf("strange story", "could be true")
+        ),
+        QuizQuestion(
+            id = "egi5_u29_q38",
+            bookId = SampleDataProvider.BOOK_EGI5,
+            unitNumber = 29,
+            type = QuestionType.TRANSLATE_ID_TO_EN,
+            prompt = "Sarah mustahil sudah menerima pesan saya.",
+            hint = "Mustahil lampau → 'couldn't have received'.",
+            correctAnswer = "Sarah couldn't have received my message.",
+            acceptedAlternatives = listOf(
+                "Sarah could not have received my message.",
+                "Sarah can't have received my message."
+            ),
+            explanationId = "'couldn't have received' bermakna mustahil diterima, berbeda dari 'might not have received'. Sumber: English Grammar in Use - Fifth Edition, hlm. 58–59.",
+            bookReference = BOOK_REF,
+            pageNumber = "hlm. 58–59",
+            vocabTags = listOf("couldn't have received", "message")
+        ),
+        QuizQuestion(
+            id = "egi5_u29_q39",
+            bookId = SampleDataProvider.BOOK_EGI5,
+            unitNumber = 29,
+            type = QuestionType.TRANSLATE_ID_TO_EN,
+            prompt = "Dia mungkin tidak menerimanya.",
+            hint = "Subjek 'She', gunakan 'might not have received it'.",
+            correctAnswer = "She might not have received it.",
+            acceptedAlternatives = listOf("She may not have received it."),
+            explanationId = "Gunakan 'might not have' untuk 'mungkin tidak' di masa lampau. Sumber: English Grammar in Use - Fifth Edition, hlm. 58–59.",
+            bookReference = BOOK_REF,
+            pageNumber = "hlm. 58–59",
+            vocabTags = listOf("might not have received")
+        ),
+        QuizQuestion(
+            id = "egi5_u29_q40",
+            bookId = SampleDataProvider.BOOK_EGI5,
+            unitNumber = 29,
+            type = QuestionType.TRANSLATE_ID_TO_EN,
+            prompt = "Saya tidak yakin. Itu mungkin saudara laki-lakinya.",
+            hint = "'I'm not sure.' + 'may be her brother'.",
+            correctAnswer = "I'm not sure. It may be her brother.",
+            acceptedAlternatives = listOf(
+                "I am not sure. It may be her brother.",
+                "I'm not sure. It might be her brother."
+            ),
+            explanationId = "Gunakan 'may be' (2 kata) setelah subjek 'It'. Sumber: English Grammar in Use - Fifth Edition, hlm. 59 & 341–342.",
+            bookReference = BOOK_REF,
+            pageNumber = "hlm. 59 & 341–342",
+            vocabTags = listOf("not sure", "may be", "brother")
+        ),
+        QuizQuestion(
+            id = "egi5_u29_q41",
+            bookId = SampleDataProvider.BOOK_EGI5,
+            unitNumber = 29,
+            type = QuestionType.TRANSLATE_ID_TO_EN,
+            prompt = "Saya tidak melihatnya. Dia mungkin belum tiba.",
+            hint = "'I can't see her.' + 'may not have arrived yet'.",
+            correctAnswer = "I can't see her. She may not have arrived yet.",
+            acceptedAlternatives = listOf(
+                "I can't see her. She might not have arrived yet.",
+                "I cannot see her. She may not have arrived yet."
+            ),
+            explanationId = "Gunakan 'may not have arrived yet' untuk kemungkinan negatif lampau hingga saat ini. Sumber: English Grammar in Use - Fifth Edition, hlm. 59 & 341–342.",
+            bookReference = BOOK_REF,
+            pageNumber = "hlm. 59 & 341–342",
+            vocabTags = listOf("can't see", "may not have arrived")
+        ),
+        QuizQuestion(
+            id = "egi5_u29_q42",
+            bookId = SampleDataProvider.BOOK_EGI5,
+            unitNumber = 29,
+            type = QuestionType.TRANSLATE_ID_TO_EN,
+            prompt = "Dia (laki-laki) mungkin sedang menunggu di luar.",
+            hint = "Continuous: 'might be waiting outside'.",
+            correctAnswer = "He might be waiting outside.",
+            acceptedAlternatives = listOf("He may be waiting outside."),
+            explanationId = "Gunakan 'might be + V-ing' untuk kemungkinan aktivitas sedang berlangsung sekarang. Sumber: English Grammar in Use - Fifth Edition, hlm. 59 & 341–342.",
+            bookReference = BOOK_REF,
+            pageNumber = "hlm. 59 & 341–342",
+            vocabTags = listOf("might be waiting", "outside")
+        ),
+        QuizQuestion(
+            id = "egi5_u29_q43",
+            bookId = SampleDataProvider.BOOK_EGI5,
+            unitNumber = 29,
+            type = QuestionType.TRANSLATE_ID_TO_EN,
+            prompt = "Tidak, polisi mengatakan itu tidak mungkin kecelakaan. Itu disengaja.",
+            hint = "'couldn't have been an accident' dan 'deliberate'.",
+            correctAnswer = "No, the police say it couldn't have been an accident. It was deliberate.",
+            acceptedAlternatives = listOf("No, the police say it could not have been an accident. It was deliberate."),
+            explanationId = "Karena disengaja ('deliberate'), gunakan 'couldn't have been' (mustahil), bukan 'might not have been'. Sumber: English Grammar in Use - Fifth Edition, hlm. 59 & 341–342.",
+            bookReference = BOOK_REF,
+            pageNumber = "hlm. 59 & 341–342",
+            vocabTags = listOf("police", "couldn't have been", "deliberate")
+        ),
+        QuizQuestion(
+            id = "egi5_u29_q44",
+            bookId = SampleDataProvider.BOOK_EGI5,
+            unitNumber = 29,
+            type = QuestionType.TRANSLATE_ID_TO_EN,
+            prompt = "Mungkin dia (laki-laki) sedang macet.",
+            hint = "Awali dengan satu kata 'Maybe' (= perhaps) dan 'stuck in traffic'.",
+            correctAnswer = "Maybe he is stuck in traffic.",
+            acceptedAlternatives = listOf("Maybe he's stuck in traffic.", "Perhaps he is stuck in traffic."),
+            explanationId = "Di awal kalimat sebelum subjek+verb, gunakan satu kata 'Maybe' (= perhaps). Sumber: English Grammar in Use - Fifth Edition, hlm. 58.",
+            bookReference = BOOK_REF,
+            pageNumber = "hlm. 58",
+            vocabTags = listOf("maybe", "stuck in traffic")
+        ),
+        QuizQuestion(
+            id = "egi5_u29_q45",
+            bookId = SampleDataProvider.BOOK_EGI5,
+            unitNumber = 29,
+            type = QuestionType.TRANSLATE_ID_TO_EN,
+            prompt = "Mereka mungkin tertinggal kereta.",
+            hint = "Lampau: 'may have missed the train'.",
+            correctAnswer = "They may have missed the train.",
+            acceptedAlternatives = listOf("They might have missed the train."),
+            explanationId = "Gunakan 'may/might have + V3' untuk kemungkinan kejadian di masa lampau. Sumber: English Grammar in Use - Fifth Edition, hlm. 58.",
+            bookReference = BOOK_REF,
+            pageNumber = "hlm. 58",
+            vocabTags = listOf("may have missed", "train")
+        ),
+
+        // --- 15 TRANSLATE EN -> ID ---
+        QuizQuestion(
+            id = "egi5_u29_q46",
+            bookId = SampleDataProvider.BOOK_EGI5,
+            unitNumber = 29,
+            type = QuestionType.TRANSLATE_EN_TO_ID,
+            prompt = "It may be true.",
+            hint = "'may be' = mungkin.",
+            correctAnswer = "Itu mungkin benar.",
+            acceptedAlternatives = listOf("Hal itu mungkin benar."),
+            explanationId = "'may be' (2 kata) menyatakan kemungkinan saat ini. Sumber: English Grammar in Use - Fifth Edition, hlm. 58.",
+            bookReference = BOOK_REF,
+            pageNumber = "hlm. 58",
+            vocabTags = listOf("may be", "true")
+        ),
+        QuizQuestion(
+            id = "egi5_u29_q47",
+            bookId = SampleDataProvider.BOOK_EGI5,
+            unitNumber = 29,
+            type = QuestionType.TRANSLATE_EN_TO_ID,
+            prompt = "She might know.",
+            hint = "'might know' = mungkin tahu.",
+            correctAnswer = "Dia mungkin tahu.",
+            acceptedAlternatives = listOf("Dia (perempuan) mungkin tahu."),
+            explanationId = "'might + V1' dipakai untuk kemungkinan saat ini atau masa depan. Sumber: English Grammar in Use - Fifth Edition, hlm. 58.",
+            bookReference = BOOK_REF,
+            pageNumber = "hlm. 58",
+            vocabTags = listOf("might know")
+        ),
+        QuizQuestion(
+            id = "egi5_u29_q48",
+            bookId = SampleDataProvider.BOOK_EGI5,
+            unitNumber = 29,
+            type = QuestionType.TRANSLATE_EN_TO_ID,
+            prompt = "It may not be true.",
+            hint = "'may not' = mungkin tidak.",
+            correctAnswer = "Itu mungkin tidak benar.",
+            acceptedAlternatives = listOf("Hal itu mungkin tidak benar."),
+            explanationId = "Negatif kemungkinan saat ini menggunakan 'may not' atau 'might not'. Sumber: English Grammar in Use - Fifth Edition, hlm. 58.",
+            bookReference = BOOK_REF,
+            pageNumber = "hlm. 58",
+            vocabTags = listOf("may not", "true")
+        ),
+        QuizQuestion(
+            id = "egi5_u29_q49",
+            bookId = SampleDataProvider.BOOK_EGI5,
+            unitNumber = 29,
+            type = QuestionType.TRANSLATE_EN_TO_ID,
+            prompt = "Maybe it is true.",
+            hint = "'Maybe' (1 kata) = perhaps = mungkin.",
+            correctAnswer = "Mungkin itu benar.",
+            acceptedAlternatives = listOf("Barangkali itu benar.", "Mungkin hal itu benar."),
+            explanationId = "'Maybe' (1 kata) adalah kata keterangan yang artinya sama dengan 'perhaps'. Sumber: English Grammar in Use - Fifth Edition, hlm. 58.",
+            bookReference = BOOK_REF,
+            pageNumber = "hlm. 58",
+            vocabTags = listOf("maybe", "true")
+        ),
+        QuizQuestion(
+            id = "egi5_u29_q50",
+            bookId = SampleDataProvider.BOOK_EGI5,
+            unitNumber = 29,
+            type = QuestionType.TRANSLATE_EN_TO_ID,
+            prompt = "She may have been asleep.",
+            hint = "'asleep' = tertidur.",
+            correctAnswer = "Dia mungkin sedang tertidur tadi.",
+            acceptedAlternatives = listOf("Dia mungkin sedang tertidur.", "Dia mungkin tertidur."),
+            explanationId = "'may have been' menyatakan kemungkinan di masa lampau. Sumber: English Grammar in Use - Fifth Edition, hlm. 58.",
+            bookReference = BOOK_REF,
+            pageNumber = "hlm. 58",
+            vocabTags = listOf("may have been", "asleep")
+        ),
+        QuizQuestion(
+            id = "egi5_u29_q51",
+            bookId = SampleDataProvider.BOOK_EGI5,
+            unitNumber = 29,
+            type = QuestionType.TRANSLATE_EN_TO_ID,
+            prompt = "You might have left it at work.",
+            hint = "'left' = meninggalkan.",
+            correctAnswer = "Kamu mungkin meninggalkannya di tempat kerja.",
+            acceptedAlternatives = listOf("Kamu mungkin meninggalkannya di kantor.", "Anda mungkin meninggalkannya di tempat kerja."),
+            explanationId = "'might have left' menunjukkan kemungkinan tindakan di masa lampau. Sumber: English Grammar in Use - Fifth Edition, hlm. 58.",
+            bookReference = BOOK_REF,
+            pageNumber = "hlm. 58",
+            vocabTags = listOf("might have left", "at work")
+        ),
+        QuizQuestion(
+            id = "egi5_u29_q52",
+            bookId = SampleDataProvider.BOOK_EGI5,
+            unitNumber = 29,
+            type = QuestionType.TRANSLATE_EN_TO_ID,
+            prompt = "She might not have known about it.",
+            hint = "'might not have known' = mungkin tidak tahu.",
+            correctAnswer = "Dia mungkin tidak tahu tentang hal itu.",
+            acceptedAlternatives = listOf("Dia mungkin tidak mengetahui tentang hal itu.", "Dia mungkin tidak mengetahuinya."),
+            explanationId = "'might not have + V3' dipakai untuk kemungkinan negatif masa lampau. Sumber: English Grammar in Use - Fifth Edition, hlm. 58.",
+            bookReference = BOOK_REF,
+            pageNumber = "hlm. 58",
+            vocabTags = listOf("might not have known")
+        ),
+        QuizQuestion(
+            id = "egi5_u29_q53",
+            bookId = SampleDataProvider.BOOK_EGI5,
+            unitNumber = 29,
+            type = QuestionType.TRANSLATE_EN_TO_ID,
+            prompt = "It's a strange story, but it could be true.",
+            hint = "'strange story' = cerita yang aneh.",
+            correctAnswer = "Itu cerita yang aneh, tetapi bisa saja benar.",
+            acceptedAlternatives = listOf("Itu adalah cerita yang aneh, tapi mungkin benar."),
+            explanationId = "Dalam kalimat positif, 'could' mirip dengan 'may/might'. Sumber: English Grammar in Use - Fifth Edition, hlm. 58.",
+            bookReference = BOOK_REF,
+            pageNumber = "hlm. 58",
+            vocabTags = listOf("strange story", "could be true")
+        ),
+        QuizQuestion(
+            id = "egi5_u29_q54",
+            bookId = SampleDataProvider.BOOK_EGI5,
+            unitNumber = 29,
+            type = QuestionType.TRANSLATE_EN_TO_ID,
+            prompt = "Sarah couldn't have received my message.",
+            hint = "'couldn't have' = mustahil / tidak mungkin (bukan 'mungkin tidak').",
+            correctAnswer = "Sarah mustahil sudah menerima pesan saya.",
+            acceptedAlternatives = listOf("Sarah tidak mungkin sudah menerima pesan saya.", "Sarah tidak mungkin menerima pesanku."),
+            explanationId = "'couldn't have received' menegaskan ketidakmungkinan/kemustahilan di masa lalu. Sumber: English Grammar in Use - Fifth Edition, hlm. 58–59.",
+            bookReference = BOOK_REF,
+            pageNumber = "hlm. 58–59",
+            vocabTags = listOf("couldn't have received", "message")
+        ),
+        QuizQuestion(
+            id = "egi5_u29_q55",
+            bookId = SampleDataProvider.BOOK_EGI5,
+            unitNumber = 29,
+            type = QuestionType.TRANSLATE_EN_TO_ID,
+            prompt = "She might not have received it.",
+            hint = "'might not have' = mungkin tidak.",
+            correctAnswer = "Dia mungkin belum menerimanya.",
+            acceptedAlternatives = listOf("Dia mungkin tidak menerimanya."),
+            explanationId = "Berbeda dengan 'couldn't have', 'might not have' berarti masih ada kemungkinan tidak diterima. Sumber: English Grammar in Use - Fifth Edition, hlm. 58–59.",
+            bookReference = BOOK_REF,
+            pageNumber = "hlm. 58–59",
+            vocabTags = listOf("might not have received")
+        ),
+        QuizQuestion(
+            id = "egi5_u29_q56",
+            bookId = SampleDataProvider.BOOK_EGI5,
+            unitNumber = 29,
+            type = QuestionType.TRANSLATE_EN_TO_ID,
+            prompt = "I'm not sure. It may be her brother.",
+            hint = "'her brother' = saudara laki-lakinya.",
+            correctAnswer = "Saya tidak yakin. Itu mungkin saudara laki-lakinya.",
+            acceptedAlternatives = listOf("Aku tidak yakin. Itu mungkin kakak laki-lakinya.", "Saya tidak yakin. Itu mungkin adik laki-lakinya."),
+            explanationId = "'may be' (2 kata) digunakan untuk tebakan kemungkinan saat ini. Sumber: English Grammar in Use - Fifth Edition, hlm. 59 & 341–342.",
+            bookReference = BOOK_REF,
+            pageNumber = "hlm. 59 & 341–342",
+            vocabTags = listOf("not sure", "may be", "brother")
+        ),
+        QuizQuestion(
+            id = "egi5_u29_q57",
+            bookId = SampleDataProvider.BOOK_EGI5,
+            unitNumber = 29,
+            type = QuestionType.TRANSLATE_EN_TO_ID,
+            prompt = "I can't see her. She may not have arrived yet.",
+            hint = "'yet' = belum (dalam kalimat negatif).",
+            correctAnswer = "Saya tidak melihatnya. Dia mungkin belum tiba.",
+            acceptedAlternatives = listOf("Saya tidak bisa melihatnya. Dia mungkin belum sampai."),
+            explanationId = "'may not have arrived yet' menyatakan kemungkinan dia belum tiba sampai sekarang. Sumber: English Grammar in Use - Fifth Edition, hlm. 59 & 341–342.",
+            bookReference = BOOK_REF,
+            pageNumber = "hlm. 59 & 341–342",
+            vocabTags = listOf("may not have arrived", "yet")
+        ),
+        QuizQuestion(
+            id = "egi5_u29_q58",
+            bookId = SampleDataProvider.BOOK_EGI5,
+            unitNumber = 29,
+            type = QuestionType.TRANSLATE_EN_TO_ID,
+            prompt = "He might be waiting outside.",
+            hint = "'waiting outside' = menunggu di luar.",
+            correctAnswer = "Dia mungkin sedang menunggu di luar.",
+            acceptedAlternatives = listOf("Dia (laki-laki) mungkin sedang menunggu di luar."),
+            explanationId = "'might be + V-ing' menyatakan kemungkinan kegiatan yang sedang berlangsung sekarang. Sumber: English Grammar in Use - Fifth Edition, hlm. 59 & 341–342.",
+            bookReference = BOOK_REF,
+            pageNumber = "hlm. 59 & 341–342",
+            vocabTags = listOf("might be waiting", "outside")
+        ),
+        QuizQuestion(
+            id = "egi5_u29_q59",
+            bookId = SampleDataProvider.BOOK_EGI5,
+            unitNumber = 29,
+            type = QuestionType.TRANSLATE_EN_TO_ID,
+            prompt = "No, the police say it couldn't have been an accident. It was deliberate.",
+            hint = "'deliberate' = disengaja.",
+            correctAnswer = "Tidak, polisi mengatakan itu tidak mungkin kecelakaan. Itu disengaja.",
+            acceptedAlternatives = listOf("Tidak, polisi bilang itu mustahil kecelakaan. Itu disengaja."),
+            explanationId = "'couldn't have been' menunjukkan sesuatu yang mustahil terjadi di masa lampau. Sumber: English Grammar in Use - Fifth Edition, hlm. 59 & 341–342.",
+            bookReference = BOOK_REF,
+            pageNumber = "hlm. 59 & 341–342",
+            vocabTags = listOf("police", "accident", "deliberate")
+        ),
+        QuizQuestion(
+            id = "egi5_u29_q60",
+            bookId = SampleDataProvider.BOOK_EGI5,
+            unitNumber = 29,
+            type = QuestionType.TRANSLATE_EN_TO_ID,
+            prompt = "I might have put my keys on the table.",
+            hint = "'keys' = kunci, 'on the table' = di atas meja.",
+            correctAnswer = "Saya mungkin menaruh kunci saya di atas meja.",
+            acceptedAlternatives = listOf("Aku mungkin meletakkan kunciku di atas meja."),
+            explanationId = "'might have put' dipakai untuk kemungkinan tindakan masa lalu. Sumber: English Grammar in Use - Fifth Edition, hlm. 58.",
+            bookReference = BOOK_REF,
+            pageNumber = "hlm. 58",
+            vocabTags = listOf("might have put", "keys", "table")
+        )
+    )
+}

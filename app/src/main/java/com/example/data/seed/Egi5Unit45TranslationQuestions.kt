@@ -1,0 +1,443 @@
+package com.example.data.seed
+
+import com.example.domain.model.QuestionType
+import com.example.domain.model.QuizQuestion
+
+/**
+ * Bank soal Unit 45 (Bagian 2 — Terjemahan) — English Grammar in Use (Fifth Edition), hlm. 90–91 & kunci hlm. 345.
+ * it is said that ... / he is said to ... / he is supposed to ...
+ * Berisi 15 Terjemahan Indonesia → Inggris + 15 Terjemahan Inggris → Indonesia = 30 soal.
+ */
+internal object Egi5Unit45TranslationQuestions {
+
+    private const val BOOK_REF = "English Grammar in Use - Fifth Edition"
+
+    val questions: List<QuizQuestion> = listOf(
+        // --- 15 TRANSLATE ID -> EN ---
+        QuizQuestion(
+            id = "egi5_u45_q31",
+            bookId = SampleDataProvider.BOOK_EGI5,
+            unitNumber = 45,
+            type = QuestionType.TRANSLATE_ID_TO_EN,
+            prompt = "Dikatakan bahwa dia berusia 108 tahun.",
+            hint = "Gunakan 'It is said that ...'.",
+            correctAnswer = "It is said that he is 108 years old.",
+            acceptedAlternatives = listOf("It's said that he is 108 years old."),
+            explanationId = "Pola laporan pendapat umum dengan klausa 'that': 'It is said that he is 108 years old.'. Sumber: English Grammar in Use - Fifth Edition, hlm. 90.",
+            bookReference = BOOK_REF,
+            pageNumber = "hlm. 90",
+            vocabTags = listOf("it is said that")
+        ),
+        QuizQuestion(
+            id = "egi5_u45_q32",
+            bookId = SampleDataProvider.BOOK_EGI5,
+            unitNumber = 45,
+            type = QuestionType.TRANSLATE_ID_TO_EN,
+            prompt = "Dia dikatakan berusia 108 tahun.",
+            hint = "Gunakan 'He is said to be ...'.",
+            correctAnswer = "He is said to be 108 years old.",
+            acceptedAlternatives = listOf("He's said to be 108 years old."),
+            explanationId = "Pola infinitive laporan umum: 'He is said to be 108 years old.'. Sumber: English Grammar in Use - Fifth Edition, hlm. 90.",
+            bookReference = BOOK_REF,
+            pageNumber = "hlm. 90",
+            vocabTags = listOf("he is said to be")
+        ),
+        QuizQuestion(
+            id = "egi5_u45_q33",
+            bookId = SampleDataProvider.BOOK_EGI5,
+            unitNumber = 45,
+            type = QuestionType.TRANSLATE_ID_TO_EN,
+            prompt = "Dua orang dilaporkan telah terluka.",
+            hint = "Gunakan 'to have been injured'.",
+            correctAnswer = "Two people are reported to have been injured.",
+            explanationId = "Gunakan 'to have been + V3' untuk kejadian pasif lampau yang dilaporkan. Sumber: English Grammar in Use - Fifth Edition, hlm. 90.",
+            bookReference = BOOK_REF,
+            pageNumber = "hlm. 90",
+            vocabTags = listOf("are reported", "to have been injured")
+        ),
+        QuizQuestion(
+            id = "egi5_u45_q34",
+            bookId = SampleDataProvider.BOOK_EGI5,
+            unitNumber = 45,
+            type = QuestionType.TRANSLATE_ID_TO_EN,
+            prompt = "Banyak orang dilaporkan kehilangan tempat tinggal setelah banjir.",
+            hint = "Gunakan 'Many people are reported to be homeless after the floods.'.",
+            correctAnswer = "Many people are reported to be homeless after the floods.",
+            explanationId = "Contoh latihan buku menggunakan 'are reported to be'. Sumber: English Grammar in Use - Fifth Edition, hlm. 91 & 345.",
+            bookReference = BOOK_REF,
+            pageNumber = "hlm. 91 & 345",
+            vocabTags = listOf("homeless", "floods")
+        ),
+        QuizQuestion(
+            id = "egi5_u45_q35",
+            bookId = SampleDataProvider.BOOK_EGI5,
+            unitNumber = 45,
+            type = QuestionType.TRANSLATE_ID_TO_EN,
+            prompt = "Para pencuri diperkirakan masuk melalui jendela.",
+            hint = "Gunakan 'are thought to have got in through a window'.",
+            correctAnswer = "The thieves are thought to have got in through a window.",
+            acceptedAlternatives = listOf("The thieves are thought to have gotten in through a window."),
+            explanationId = "Contoh latihan buku untuk tindakan lampau yang dilaporkan. Sumber: English Grammar in Use - Fifth Edition, hlm. 91 & 345.",
+            bookReference = BOOK_REF,
+            pageNumber = "hlm. 91 & 345",
+            vocabTags = listOf("thieves", "are thought to")
+        ),
+        QuizQuestion(
+            id = "egi5_u45_q36",
+            bookId = SampleDataProvider.BOOK_EGI5,
+            unitNumber = 45,
+            type = QuestionType.TRANSLATE_ID_TO_EN,
+            prompt = "Katanya itu bagus.",
+            hint = "Sama dengan 'said to': 'It's supposed to be good.'.",
+            correctAnswer = "It's supposed to be good.",
+            acceptedAlternatives = listOf("It is supposed to be good."),
+            explanationId = "'supposed to' dapat bermakna 'said to' (menurut kata orang). Sumber: English Grammar in Use - Fifth Edition, hlm. 90.",
+            bookReference = BOOK_REF,
+            pageNumber = "hlm. 90",
+            vocabTags = listOf("supposed to be good")
+        ),
+        QuizQuestion(
+            id = "egi5_u45_q37",
+            bookId = SampleDataProvider.BOOK_EGI5,
+            unitNumber = 45,
+            type = QuestionType.TRANSLATE_ID_TO_EN,
+            prompt = "Rencana itu seharusnya menjadi rahasia.",
+            hint = "Gunakan 'The plan is supposed to be a secret.'.",
+            correctAnswer = "The plan is supposed to be a secret.",
+            explanationId = "'supposed to' berarti apa yang direncanakan/diatur/diharapkan. Sumber: English Grammar in Use - Fifth Edition, hlm. 90.",
+            bookReference = BOOK_REF,
+            pageNumber = "hlm. 90",
+            vocabTags = listOf("plan", "secret", "supposed to")
+        ),
+        QuizQuestion(
+            id = "egi5_u45_q38",
+            bookId = SampleDataProvider.BOOK_EGI5,
+            unitNumber = 45,
+            type = QuestionType.TRANSLATE_ID_TO_EN,
+            prompt = "Seharusnya kamu sedang berlibur.",
+            hint = "Gunakan 'You're supposed to be on holiday.'.",
+            correctAnswer = "You're supposed to be on holiday.",
+            acceptedAlternatives = listOf(
+                "You are supposed to be on holiday.",
+                "You're supposed to be on vacation."
+            ),
+            explanationId = "'You're supposed to be on holiday.' menunjukkan apa yang seharusnya terjadi sesuai jadwal. Sumber: English Grammar in Use - Fifth Edition, hlm. 90.",
+            bookReference = BOOK_REF,
+            pageNumber = "hlm. 90",
+            vocabTags = listOf("supposed to", "holiday")
+        ),
+        QuizQuestion(
+            id = "egi5_u45_q39",
+            bookId = SampleDataProvider.BOOK_EGI5,
+            unitNumber = 45,
+            type = QuestionType.TRANSLATE_ID_TO_EN,
+            prompt = "Kamu tidak boleh memarkir mobilmu di sini.",
+            hint = "Gunakan 'not supposed to'.",
+            correctAnswer = "You're not supposed to park your car here.",
+            acceptedAlternatives = listOf("You are not supposed to park your car here."),
+            explanationId = "'not supposed to' berarti tidak diperbolehkan/dilarang. Sumber: English Grammar in Use - Fifth Edition, hlm. 90.",
+            bookReference = BOOK_REF,
+            pageNumber = "hlm. 90",
+            vocabTags = listOf("not supposed to", "park")
+        ),
+        QuizQuestion(
+            id = "egi5_u45_q40",
+            bookId = SampleDataProvider.BOOK_EGI5,
+            unitNumber = 45,
+            type = QuestionType.TRANSLATE_ID_TO_EN,
+            prompt = "Kami seharusnya mulai bekerja pukul 8.15.",
+            hint = "Gunakan 'We're supposed to start work at 8.15.'.",
+            correctAnswer = "We're supposed to start work at 8.15.",
+            acceptedAlternatives = listOf(
+                "We are supposed to start work at 8.15.",
+                "We're supposed to start work at 8:15."
+            ),
+            explanationId = "Contoh latihan buku menggunakan 'supposed to start work'. Sumber: English Grammar in Use - Fifth Edition, hlm. 91 & 345.",
+            bookReference = BOOK_REF,
+            pageNumber = "hlm. 91 & 345",
+            vocabTags = listOf("supposed to start work")
+        ),
+        QuizQuestion(
+            id = "egi5_u45_q41",
+            bookId = SampleDataProvider.BOOK_EGI5,
+            unitNumber = 45,
+            type = QuestionType.TRANSLATE_ID_TO_EN,
+            prompt = "Seharusnya saya menelepon Helen tadi malam, tetapi saya benar-benar lupa.",
+            hint = "Gunakan 'I was supposed to phone Helen last night, ...'.",
+            correctAnswer = "I was supposed to phone Helen last night, but I completely forgot.",
+            acceptedAlternatives = listOf("I was supposed to call Helen last night, but I completely forgot."),
+            explanationId = "Contoh latihan buku untuk kewajiban masa lalu yang tidak terlaksana. Sumber: English Grammar in Use - Fifth Edition, hlm. 91 & 345.",
+            bookReference = BOOK_REF,
+            pageNumber = "hlm. 91 & 345",
+            vocabTags = listOf("was supposed to phone", "forgot")
+        ),
+        QuizQuestion(
+            id = "egi5_u45_q42",
+            bookId = SampleDataProvider.BOOK_EGI5,
+            unitNumber = 45,
+            type = QuestionType.TRANSLATE_ID_TO_EN,
+            prompt = "Diyakini bahwa perusahaan itu sedang merugi.",
+            hint = "Gunakan 'It is believed that ...'.",
+            correctAnswer = "It is believed that the company is losing money.",
+            explanationId = "Pola laporan pendapat umum dengan 'believed'. Sumber: English Grammar in Use - Fifth Edition, hlm. 90.",
+            bookReference = BOOK_REF,
+            pageNumber = "hlm. 90",
+            vocabTags = listOf("it is believed", "losing money")
+        ),
+        QuizQuestion(
+            id = "egi5_u45_q43",
+            bookId = SampleDataProvider.BOOK_EGI5,
+            unitNumber = 45,
+            type = QuestionType.TRANSLATE_ID_TO_EN,
+            prompt = "Pemogokan itu diperkirakan segera berakhir.",
+            hint = "Gunakan 'The strike is expected to end soon.'.",
+            correctAnswer = "The strike is expected to end soon.",
+            explanationId = "Pola pasif pelaporan 'is expected to + V1'. Sumber: English Grammar in Use - Fifth Edition, hlm. 90.",
+            bookReference = BOOK_REF,
+            pageNumber = "hlm. 90",
+            vocabTags = listOf("strike", "expected to end")
+        ),
+        QuizQuestion(
+            id = "egi5_u45_q44",
+            bookId = SampleDataProvider.BOOK_EGI5,
+            unitNumber = 45,
+            type = QuestionType.TRANSLATE_ID_TO_EN,
+            prompt = "Diketahui bahwa dia berbicara enam bahasa.",
+            hint = "Gunakan 'It is known that ...'.",
+            correctAnswer = "It is known that she speaks six languages.",
+            acceptedAlternatives = listOf("It is known that he speaks six languages."),
+            explanationId = "Kata kerja pelaporan 'known' dengan pola 'It is known that ...'. Sumber: English Grammar in Use - Fifth Edition, hlm. 90.",
+            bookReference = BOOK_REF,
+            pageNumber = "hlm. 90",
+            vocabTags = listOf("it is known", "languages")
+        ),
+        QuizQuestion(
+            id = "egi5_u45_q45",
+            bookId = SampleDataProvider.BOOK_EGI5,
+            unitNumber = 45,
+            type = QuestionType.TRANSLATE_ID_TO_EN,
+            prompt = "Dia diduga telah mencuri lukisan itu.",
+            hint = "Gunakan 'He is alleged to have stolen the painting.'.",
+            correctAnswer = "He is alleged to have stolen the painting.",
+            explanationId = "Pola laporan tuduhan tindakan lampau: 'is alleged to have + V3'. Sumber: English Grammar in Use - Fifth Edition, hlm. 90.",
+            bookReference = BOOK_REF,
+            pageNumber = "hlm. 90",
+            vocabTags = listOf("alleged", "stolen", "painting")
+        ),
+
+        // --- 15 TRANSLATE EN -> ID ---
+        QuizQuestion(
+            id = "egi5_u45_q46",
+            bookId = SampleDataProvider.BOOK_EGI5,
+            unitNumber = 45,
+            type = QuestionType.TRANSLATE_EN_TO_ID,
+            prompt = "It is said that he is 108 years old.",
+            hint = "Laporan pendapat umum.",
+            correctAnswer = "Dikatakan bahwa dia berusia 108 tahun.",
+            acceptedAlternatives = listOf("Konon dia berumur 108 tahun."),
+            explanationId = "Pola 'It is said that ...' melaporkan perkataan/pendapat umum. Sumber: English Grammar in Use - Fifth Edition, hlm. 90.",
+            bookReference = BOOK_REF,
+            pageNumber = "hlm. 90",
+            vocabTags = listOf("it is said that")
+        ),
+        QuizQuestion(
+            id = "egi5_u45_q47",
+            bookId = SampleDataProvider.BOOK_EGI5,
+            unitNumber = 45,
+            type = QuestionType.TRANSLATE_EN_TO_ID,
+            prompt = "He is said to be 108 years old.",
+            hint = "Sama artinya dengan 'It is said that he is ...'.",
+            correctAnswer = "Dia dikatakan berusia 108 tahun.",
+            acceptedAlternatives = listOf("Ia dikatakan berumur 108 tahun."),
+            explanationId = "Pola infinitive 'He is said to be ...'. Sumber: English Grammar in Use - Fifth Edition, hlm. 90.",
+            bookReference = BOOK_REF,
+            pageNumber = "hlm. 90",
+            vocabTags = listOf("he is said to be")
+        ),
+        QuizQuestion(
+            id = "egi5_u45_q48",
+            bookId = SampleDataProvider.BOOK_EGI5,
+            unitNumber = 45,
+            type = QuestionType.TRANSLATE_EN_TO_ID,
+            prompt = "Two people are reported to have been injured.",
+            hint = "'injured' = terluka.",
+            correctAnswer = "Dua orang dilaporkan telah terluka.",
+            acceptedAlternatives = listOf("Dua orang dilaporkan terluka."),
+            explanationId = "Pola laporan berita dengan kejadian pasif lampau 'to have been injured'. Sumber: English Grammar in Use - Fifth Edition, hlm. 90.",
+            bookReference = BOOK_REF,
+            pageNumber = "hlm. 90",
+            vocabTags = listOf("reported", "injured")
+        ),
+        QuizQuestion(
+            id = "egi5_u45_q49",
+            bookId = SampleDataProvider.BOOK_EGI5,
+            unitNumber = 45,
+            type = QuestionType.TRANSLATE_EN_TO_ID,
+            prompt = "Many people are reported to be homeless after the floods.",
+            hint = "'homeless' = kehilangan tempat tinggal / tunawisma, 'floods' = banjir.",
+            correctAnswer = "Banyak orang dilaporkan kehilangan tempat tinggal setelah banjir.",
+            acceptedAlternatives = listOf("Banyak orang dilaporkan menjadi tunawisma setelah banjir."),
+            explanationId = "Contoh latihan buku untuk pola 'are reported to be'. Sumber: English Grammar in Use - Fifth Edition, hlm. 91 & 345.",
+            bookReference = BOOK_REF,
+            pageNumber = "hlm. 91 & 345",
+            vocabTags = listOf("homeless", "floods")
+        ),
+        QuizQuestion(
+            id = "egi5_u45_q50",
+            bookId = SampleDataProvider.BOOK_EGI5,
+            unitNumber = 45,
+            type = QuestionType.TRANSLATE_EN_TO_ID,
+            prompt = "The thieves are thought to have got in through a window.",
+            hint = "'thieves' = pencuri.",
+            correctAnswer = "Para pencuri diperkirakan masuk melalui jendela.",
+            acceptedAlternatives = listOf("Para pencuri diduga masuk lewat sebuah jendela."),
+            explanationId = "Contoh latihan buku menggunakan 'are thought to have got in'. Sumber: English Grammar in Use - Fifth Edition, hlm. 91 & 345.",
+            bookReference = BOOK_REF,
+            pageNumber = "hlm. 91 & 345",
+            vocabTags = listOf("thieves", "window")
+        ),
+        QuizQuestion(
+            id = "egi5_u45_q51",
+            bookId = SampleDataProvider.BOOK_EGI5,
+            unitNumber = 45,
+            type = QuestionType.TRANSLATE_EN_TO_ID,
+            prompt = "It's supposed to be good.",
+            hint = "Di sini 'supposed to' sama dengan 'said to'.",
+            correctAnswer = "Katanya itu bagus.",
+            acceptedAlternatives = listOf(
+                "Itu katanya bagus.",
+                "Konon itu bagus."
+            ),
+            explanationId = "Makna pertama 'supposed to' adalah sama dengan 'said to' (kata orang). Sumber: English Grammar in Use - Fifth Edition, hlm. 90.",
+            bookReference = BOOK_REF,
+            pageNumber = "hlm. 90",
+            vocabTags = listOf("supposed to")
+        ),
+        QuizQuestion(
+            id = "egi5_u45_q52",
+            bookId = SampleDataProvider.BOOK_EGI5,
+            unitNumber = 45,
+            type = QuestionType.TRANSLATE_EN_TO_ID,
+            prompt = "The plan is supposed to be a secret.",
+            hint = "'secret' = rahasia.",
+            correctAnswer = "Rencana itu seharusnya menjadi rahasia.",
+            acceptedAlternatives = listOf("Rencana itu seharusnya dirahasiakan."),
+            explanationId = "Makna kedua 'supposed to': apa yang diatur/direncanakan/diharapkan. Sumber: English Grammar in Use - Fifth Edition, hlm. 90.",
+            bookReference = BOOK_REF,
+            pageNumber = "hlm. 90",
+            vocabTags = listOf("plan", "secret")
+        ),
+        QuizQuestion(
+            id = "egi5_u45_q53",
+            bookId = SampleDataProvider.BOOK_EGI5,
+            unitNumber = 45,
+            type = QuestionType.TRANSLATE_EN_TO_ID,
+            prompt = "You're supposed to be on holiday.",
+            hint = "'on holiday' = sedang berlibur.",
+            correctAnswer = "Seharusnya kamu sedang berlibur.",
+            acceptedAlternatives = listOf("Kamu seharusnya sedang berlibur."),
+            explanationId = "'supposed to' menunjukkan apa yang diharapkan menurut jadwal/rencana. Sumber: English Grammar in Use - Fifth Edition, hlm. 90.",
+            bookReference = BOOK_REF,
+            pageNumber = "hlm. 90",
+            vocabTags = listOf("holiday", "supposed to")
+        ),
+        QuizQuestion(
+            id = "egi5_u45_q54",
+            bookId = SampleDataProvider.BOOK_EGI5,
+            unitNumber = 45,
+            type = QuestionType.TRANSLATE_EN_TO_ID,
+            prompt = "You're not supposed to park your car here.",
+            hint = "'not supposed to' = tidak boleh / dilarang.",
+            correctAnswer = "Kamu tidak boleh memarkir mobilmu di sini.",
+            acceptedAlternatives = listOf("Kamu dilarang memarkir mobil di sini."),
+            explanationId = "Bentuk negatif 'not supposed to' menyatakan larangan/tidak diizinkan. Sumber: English Grammar in Use - Fifth Edition, hlm. 90.",
+            bookReference = BOOK_REF,
+            pageNumber = "hlm. 90",
+            vocabTags = listOf("not supposed to", "park")
+        ),
+        QuizQuestion(
+            id = "egi5_u45_q55",
+            bookId = SampleDataProvider.BOOK_EGI5,
+            unitNumber = 45,
+            type = QuestionType.TRANSLATE_EN_TO_ID,
+            prompt = "We're supposed to start work at 8.15.",
+            hint = "Aturan jam mulai kerja.",
+            correctAnswer = "Kami seharusnya mulai bekerja pukul 8.15.",
+            acceptedAlternatives = listOf("Kita seharusnya mulai kerja jam 8.15."),
+            explanationId = "Contoh latihan buku menggunakan 'supposed to start work'. Sumber: English Grammar in Use - Fifth Edition, hlm. 91 & 345.",
+            bookReference = BOOK_REF,
+            pageNumber = "hlm. 91 & 345",
+            vocabTags = listOf("start work")
+        ),
+        QuizQuestion(
+            id = "egi5_u45_q56",
+            bookId = SampleDataProvider.BOOK_EGI5,
+            unitNumber = 45,
+            type = QuestionType.TRANSLATE_EN_TO_ID,
+            prompt = "I was supposed to phone Helen last night, but I completely forgot.",
+            hint = "'completely forgot' = benar-benar lupa.",
+            correctAnswer = "Seharusnya saya menelepon Helen tadi malam, tetapi saya benar-benar lupa.",
+            acceptedAlternatives = listOf("Saya seharusnya menelepon Helen semalam, tetapi saya lupa sekali."),
+            explanationId = "Contoh latihan buku menggunakan 'was supposed to' untuk rencana lampau yang terlewat. Sumber: English Grammar in Use - Fifth Edition, hlm. 91 & 345.",
+            bookReference = BOOK_REF,
+            pageNumber = "hlm. 91 & 345",
+            vocabTags = listOf("phone", "forgot")
+        ),
+        QuizQuestion(
+            id = "egi5_u45_q57",
+            bookId = SampleDataProvider.BOOK_EGI5,
+            unitNumber = 45,
+            type = QuestionType.TRANSLATE_EN_TO_ID,
+            prompt = "It is believed that the company is losing money.",
+            hint = "'losing money' = merugi / kehilangan uang.",
+            correctAnswer = "Diyakini bahwa perusahaan itu sedang merugi.",
+            acceptedAlternatives = listOf("Dipercaya bahwa perusahaan itu sedang kehilangan uang."),
+            explanationId = "Pola laporan pendapat umum dengan 'believed'. Sumber: English Grammar in Use - Fifth Edition, hlm. 90.",
+            bookReference = BOOK_REF,
+            pageNumber = "hlm. 90",
+            vocabTags = listOf("believed", "losing money")
+        ),
+        QuizQuestion(
+            id = "egi5_u45_q58",
+            bookId = SampleDataProvider.BOOK_EGI5,
+            unitNumber = 45,
+            type = QuestionType.TRANSLATE_EN_TO_ID,
+            prompt = "The strike is expected to end soon.",
+            hint = "'strike' = pemogokan.",
+            correctAnswer = "Pemogokan itu diperkirakan segera berakhir.",
+            acceptedAlternatives = listOf("Aksi mogok itu diharapkan segera berakhir."),
+            explanationId = "'is expected to end' menyatakan perkiraan/harapan umum. Sumber: English Grammar in Use - Fifth Edition, hlm. 90.",
+            bookReference = BOOK_REF,
+            pageNumber = "hlm. 90",
+            vocabTags = listOf("strike", "expected")
+        ),
+        QuizQuestion(
+            id = "egi5_u45_q59",
+            bookId = SampleDataProvider.BOOK_EGI5,
+            unitNumber = 45,
+            type = QuestionType.TRANSLATE_EN_TO_ID,
+            prompt = "It is known that she speaks six languages.",
+            hint = "'known' = diketahui.",
+            correctAnswer = "Diketahui bahwa dia berbicara enam bahasa.",
+            acceptedAlternatives = listOf("Diketahui bahwa ia menguasai enam bahasa."),
+            explanationId = "Pola pasif laporan dengan 'known'. Sumber: English Grammar in Use - Fifth Edition, hlm. 90.",
+            bookReference = BOOK_REF,
+            pageNumber = "hlm. 90",
+            vocabTags = listOf("known", "languages")
+        ),
+        QuizQuestion(
+            id = "egi5_u45_q60",
+            bookId = SampleDataProvider.BOOK_EGI5,
+            unitNumber = 45,
+            type = QuestionType.TRANSLATE_EN_TO_ID,
+            prompt = "He is alleged to have stolen the painting.",
+            hint = "'alleged' = diduga / dituduh.",
+            correctAnswer = "Dia diduga telah mencuri lukisan itu.",
+            acceptedAlternatives = listOf("Dia dituduh telah mencuri lukisan itu."),
+            explanationId = "Pola pasif laporan tuduhan dengan 'to have stolen'. Sumber: English Grammar in Use - Fifth Edition, hlm. 90.",
+            bookReference = BOOK_REF,
+            pageNumber = "hlm. 90",
+            vocabTags = listOf("alleged", "painting")
+        )
+    )
+}

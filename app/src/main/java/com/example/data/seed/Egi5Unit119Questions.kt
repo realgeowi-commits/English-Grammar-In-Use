@@ -1,0 +1,441 @@
+package com.example.data.seed
+
+import com.example.domain.model.QuestionType
+import com.example.domain.model.QuizQuestion
+
+/**
+ * Bank soal Unit 119 (Bagian 1) — English Grammar in Use - Fifth Edition, hlm. 238–239 & kunci hlm. 362.
+ * during / for / while
+ * Berisi 15 Pilihan Ganda + 15 Isi Bagian Kosong = 30 soal.
+ */
+internal object Egi5Unit119Questions {
+
+    private const val BOOK_REF = "English Grammar in Use - Fifth Edition"
+
+    val questions: List<QuizQuestion> = listOf(
+        // --- 15 MULTIPLE CHOICE ---
+        QuizQuestion(
+            id = "egi5_u119_q1",
+            bookId = SampleDataProvider.BOOK_EGI5,
+            unitNumber = 119,
+            type = QuestionType.MULTIPLE_CHOICE,
+            prompt = "I fell asleep ___ the movie.",
+            hint = "Diikuti kata benda 'the movie' (bukan durasi dan bukan klausa).",
+            options = listOf("during", "for", "while", "since"),
+            correctAnswer = "during",
+            explanationId = "Gunakan 'during + noun' untuk menyatakan kapan sesuatu terjadi selama suatu acara: 'during the movie'. Sumber: English Grammar in Use - Fifth Edition, hlm. 238.",
+            bookReference = BOOK_REF,
+            pageNumber = "hlm. 238",
+            vocabTags = listOf("during")
+        ),
+        QuizQuestion(
+            id = "egi5_u119_q2",
+            bookId = SampleDataProvider.BOOK_EGI5,
+            unitNumber = 119,
+            type = QuestionType.MULTIPLE_CHOICE,
+            prompt = "We watched TV ___ two hours last night.",
+            hint = "Menyatakan berapa lama durasinya ('two hours').",
+            options = listOf("during", "for", "while", "in"),
+            correctAnswer = "for",
+            explanationId = "Gunakan 'for + periode waktu' untuk durasi ('for two hours'). Jangan memakai 'during two hours'. Sumber: English Grammar in Use - Fifth Edition, hlm. 238.",
+            bookReference = BOOK_REF,
+            pageNumber = "hlm. 238",
+            vocabTags = listOf("for")
+        ),
+        QuizQuestion(
+            id = "egi5_u119_q3",
+            bookId = SampleDataProvider.BOOK_EGI5,
+            unitNumber = 119,
+            type = QuestionType.MULTIPLE_CHOICE,
+            prompt = "I fell asleep ___ I was watching TV.",
+            hint = "Diikuti klausa lengkap ('I was watching TV' = subject + verb).",
+            options = listOf("during", "for", "while", "since"),
+            correctAnswer = "while",
+            explanationId = "Gunakan 'while + subject + verb': 'while I was watching TV'. 'during' hanya diikuti noun. Sumber: English Grammar in Use - Fifth Edition, hlm. 238.",
+            bookReference = BOOK_REF,
+            pageNumber = "hlm. 238",
+            vocabTags = listOf("while")
+        ),
+        QuizQuestion(
+            id = "egi5_u119_q4",
+            bookId = SampleDataProvider.BOOK_EGI5,
+            unitNumber = 119,
+            type = QuestionType.MULTIPLE_CHOICE,
+            prompt = "We met some nice people ___ our holiday.",
+            hint = "Diikuti kata benda 'our holiday'.",
+            options = listOf("for", "during", "while", "until"),
+            correctAnswer = "during",
+            explanationId = "Gunakan 'during + noun' ('during our holiday'). Sumber: English Grammar in Use - Fifth Edition, hlm. 238.",
+            bookReference = BOOK_REF,
+            pageNumber = "hlm. 238",
+            vocabTags = listOf("during")
+        ),
+        QuizQuestion(
+            id = "egi5_u119_q5",
+            bookId = SampleDataProvider.BOOK_EGI5,
+            unitNumber = 119,
+            type = QuestionType.MULTIPLE_CHOICE,
+            prompt = "It rained ___ three days without stopping.",
+            hint = "Durasi 'three days' (berapa lama).",
+            options = listOf("during", "while", "for", "since"),
+            correctAnswer = "for",
+            explanationId = "Gunakan 'for' sebelum durasi waktu: 'for three days'. Sumber: English Grammar in Use - Fifth Edition, hlm. 238.",
+            bookReference = BOOK_REF,
+            pageNumber = "hlm. 238",
+            vocabTags = listOf("for")
+        ),
+        QuizQuestion(
+            id = "egi5_u119_q6",
+            bookId = SampleDataProvider.BOOK_EGI5,
+            unitNumber = 119,
+            type = QuestionType.MULTIPLE_CHOICE,
+            prompt = "Choose the CORRECT sentence (future after 'while'):",
+            hint = "Setelah 'while' untuk masa depan, gunakan PRESENT SIMPLE (JANGAN 'will').",
+            options = listOf(
+                "I hope the weather will be good while I will be there.",
+                "I hope the weather will be good while I'm there.",
+                "I hope the weather will be good during I'm there.",
+                "I hope the weather will be good for I'm there."
+            ),
+            correctAnswer = "I hope the weather will be good while I'm there.",
+            explanationId = "Untuk masa depan setelah 'while', selalu gunakan present simple ('while I'm there'), bukan 'will'. Sumber: English Grammar in Use - Fifth Edition, hlm. 238.",
+            bookReference = BOOK_REF,
+            pageNumber = "hlm. 238",
+            vocabTags = listOf("while")
+        ),
+        QuizQuestion(
+            id = "egi5_u119_q7",
+            bookId = SampleDataProvider.BOOK_EGI5,
+            unitNumber = 119,
+            type = QuestionType.MULTIPLE_CHOICE,
+            prompt = "I met Sue ___ the interval.",
+            hint = "Diikuti noun 'the interval' (jeda istirahat).",
+            options = listOf("for", "while", "during", "until"),
+            correctAnswer = "during",
+            explanationId = "Gunakan 'during + noun' ('during the interval'). Sumber: English Grammar in Use - Fifth Edition, hlm. 239 & 362.",
+            bookReference = BOOK_REF,
+            pageNumber = "hlm. 239 & 362",
+            vocabTags = listOf("during")
+        ),
+        QuizQuestion(
+            id = "egi5_u119_q8",
+            bookId = SampleDataProvider.BOOK_EGI5,
+            unitNumber = 119,
+            type = QuestionType.MULTIPLE_CHOICE,
+            prompt = "We were stuck in a traffic jam ___ two hours.",
+            hint = "Durasi waktu: berapa lama terjebak macet?",
+            options = listOf("during", "for", "while", "by"),
+            correctAnswer = "for",
+            explanationId = "Gunakan 'for + durasi': 'for two hours' (BUKAN 'during two hours'). Sumber: English Grammar in Use - Fifth Edition, hlm. 239 & 362.",
+            bookReference = BOOK_REF,
+            pageNumber = "hlm. 239 & 362",
+            vocabTags = listOf("for")
+        ),
+        QuizQuestion(
+            id = "egi5_u119_q9",
+            bookId = SampleDataProvider.BOOK_EGI5,
+            unitNumber = 119,
+            type = QuestionType.MULTIPLE_CHOICE,
+            prompt = "I met Mike ___ I was shopping.",
+            hint = "Diikuti subject + verb ('I was shopping').",
+            options = listOf("during", "for", "while", "by"),
+            correctAnswer = "while",
+            explanationId = "Gunakan 'while + subject + verb': 'while I was shopping'. Sumber: English Grammar in Use - Fifth Edition, hlm. 239 & 362.",
+            bookReference = BOOK_REF,
+            pageNumber = "hlm. 239 & 362",
+            vocabTags = listOf("while")
+        ),
+        QuizQuestion(
+            id = "egi5_u119_q10",
+            bookId = SampleDataProvider.BOOK_EGI5,
+            unitNumber = 119,
+            type = QuestionType.MULTIPLE_CHOICE,
+            prompt = "I learnt a lot ___ the course.",
+            hint = "Diikuti kata benda 'the course'.",
+            options = listOf("for", "while", "during", "until"),
+            correctAnswer = "during",
+            explanationId = "Gunakan 'during + noun' ('during the course'). Sumber: English Grammar in Use - Fifth Edition, hlm. 239 & 362.",
+            bookReference = BOOK_REF,
+            pageNumber = "hlm. 239 & 362",
+            vocabTags = listOf("during")
+        ),
+        QuizQuestion(
+            id = "egi5_u119_q11",
+            bookId = SampleDataProvider.BOOK_EGI5,
+            unitNumber = 119,
+            type = QuestionType.MULTIPLE_CHOICE,
+            prompt = "My phone rang ___ we were having dinner.",
+            hint = "Diikuti klausa lengkap ('we were having dinner').",
+            options = listOf("during", "for", "while", "since"),
+            correctAnswer = "while",
+            explanationId = "Gunakan 'while' sebelum subject + verb: 'while we were having dinner'. Sumber: English Grammar in Use - Fifth Edition, hlm. 239 & 362.",
+            bookReference = BOOK_REF,
+            pageNumber = "hlm. 239 & 362",
+            vocabTags = listOf("while")
+        ),
+        QuizQuestion(
+            id = "egi5_u119_q12",
+            bookId = SampleDataProvider.BOOK_EGI5,
+            unitNumber = 119,
+            type = QuestionType.MULTIPLE_CHOICE,
+            prompt = "Nobody knows how many people were killed ___ the war.",
+            hint = "Diikuti kata benda 'the war'.",
+            options = listOf("during", "for", "while", "since"),
+            correctAnswer = "during",
+            explanationId = "Gunakan 'during + noun' ('during the war'). Sumber: English Grammar in Use - Fifth Edition, hlm. 239 & 362.",
+            bookReference = BOOK_REF,
+            pageNumber = "hlm. 239 & 362",
+            vocabTags = listOf("during")
+        ),
+        QuizQuestion(
+            id = "egi5_u119_q13",
+            bookId = SampleDataProvider.BOOK_EGI5,
+            unitNumber = 119,
+            type = QuestionType.MULTIPLE_CHOICE,
+            prompt = "Which sentence is INCORRECT?",
+            hint = "Cari penggunaan 'during' yang diikuti durasi angka waktu.",
+            options = listOf(
+                "We waited for an hour.",
+                "We waited during an hour.",
+                "I fell asleep during the lecture.",
+                "I fell asleep while I was reading."
+            ),
+            correctAnswer = "We waited during an hour.",
+            explanationId = "Kita tidak pernah memakai 'during' sebelum durasi waktu ('an hour', 'two hours'). Gunakan 'for an hour'. Sumber: English Grammar in Use - Fifth Edition, hlm. 238.",
+            bookReference = BOOK_REF,
+            pageNumber = "hlm. 238",
+            vocabTags = listOf("for", "during")
+        ),
+        QuizQuestion(
+            id = "egi5_u119_q14",
+            bookId = SampleDataProvider.BOOK_EGI5,
+            unitNumber = 119,
+            type = QuestionType.MULTIPLE_CHOICE,
+            prompt = "For 'the morning', 'the night', and 'the summer', which prepositions are both possible?",
+            hint = "Dua preposisi untuk 'in/during the night'.",
+            options = listOf(
+                "in or during",
+                "for or while",
+                "by or until",
+                "while or since"
+            ),
+            correctAnswer = "in or during",
+            explanationId = "Untuk 'the morning', 'the night', dan 'the summer', kita boleh menggunakan 'in' maupun 'during' (misalnya 'in/during the night'). Sumber: English Grammar in Use - Fifth Edition, hlm. 238.",
+            bookReference = BOOK_REF,
+            pageNumber = "hlm. 238",
+            vocabTags = listOf("during", "in")
+        ),
+        QuizQuestion(
+            id = "egi5_u119_q15",
+            bookId = SampleDataProvider.BOOK_EGI5,
+            unitNumber = 119,
+            type = QuestionType.MULTIPLE_CHOICE,
+            prompt = "I lived in Paris ___ six months.",
+            hint = "Durasi waktu: 'six months'.",
+            options = listOf("during", "while", "for", "by"),
+            correctAnswer = "for",
+            explanationId = "Gunakan 'for' sebelum durasi waktu ('for six months'). Sumber: English Grammar in Use - Fifth Edition, hlm. 238.",
+            bookReference = BOOK_REF,
+            pageNumber = "hlm. 238",
+            vocabTags = listOf("for")
+        ),
+
+        // --- 15 FILL IN THE BLANK ---
+        QuizQuestion(
+            id = "egi5_u119_q16",
+            bookId = SampleDataProvider.BOOK_EGI5,
+            unitNumber = 119,
+            type = QuestionType.FILL_IN_BLANK,
+            prompt = "Complete with during, for, or while: I fell asleep ___ the movie.",
+            hint = "Diikuti kata benda 'the movie'.",
+            correctAnswer = "during",
+            explanationId = "Gunakan 'during' sebelum noun ('the movie'). Sumber: English Grammar in Use - Fifth Edition, hlm. 238.",
+            bookReference = BOOK_REF,
+            pageNumber = "hlm. 238",
+            vocabTags = listOf("during")
+        ),
+        QuizQuestion(
+            id = "egi5_u119_q17",
+            bookId = SampleDataProvider.BOOK_EGI5,
+            unitNumber = 119,
+            type = QuestionType.FILL_IN_BLANK,
+            prompt = "Complete with during, for, or while: We watched TV ___ two hours last night.",
+            hint = "Durasi waktu: 'two hours'.",
+            correctAnswer = "for",
+            explanationId = "Gunakan 'for' untuk durasi ('for two hours'). Sumber: English Grammar in Use - Fifth Edition, hlm. 238.",
+            bookReference = BOOK_REF,
+            pageNumber = "hlm. 238",
+            vocabTags = listOf("for")
+        ),
+        QuizQuestion(
+            id = "egi5_u119_q18",
+            bookId = SampleDataProvider.BOOK_EGI5,
+            unitNumber = 119,
+            type = QuestionType.FILL_IN_BLANK,
+            prompt = "Complete with during, for, or while: I fell asleep ___ I was watching TV.",
+            hint = "Diikuti subject + verb ('I was watching TV').",
+            correctAnswer = "while",
+            explanationId = "Gunakan 'while' sebelum klausa lengkap. Sumber: English Grammar in Use - Fifth Edition, hlm. 238.",
+            bookReference = BOOK_REF,
+            pageNumber = "hlm. 238",
+            vocabTags = listOf("while")
+        ),
+        QuizQuestion(
+            id = "egi5_u119_q19",
+            bookId = SampleDataProvider.BOOK_EGI5,
+            unitNumber = 119,
+            type = QuestionType.FILL_IN_BLANK,
+            prompt = "Complete with during, for, or while: We met some nice people ___ our holiday.",
+            hint = "Diikuti kata benda 'our holiday'.",
+            correctAnswer = "during",
+            explanationId = "Gunakan 'during + noun' ('during our holiday'). Sumber: English Grammar in Use - Fifth Edition, hlm. 238.",
+            bookReference = BOOK_REF,
+            pageNumber = "hlm. 238",
+            vocabTags = listOf("during")
+        ),
+        QuizQuestion(
+            id = "egi5_u119_q20",
+            bookId = SampleDataProvider.BOOK_EGI5,
+            unitNumber = 119,
+            type = QuestionType.FILL_IN_BLANK,
+            prompt = "Complete with during, for, or while: It rained ___ three days without stopping.",
+            hint = "Durasi: 'three days'.",
+            correctAnswer = "for",
+            explanationId = "Gunakan 'for' untuk durasi ('for three days'). Sumber: English Grammar in Use - Fifth Edition, hlm. 238.",
+            bookReference = BOOK_REF,
+            pageNumber = "hlm. 238",
+            vocabTags = listOf("for")
+        ),
+        QuizQuestion(
+            id = "egi5_u119_q21",
+            bookId = SampleDataProvider.BOOK_EGI5,
+            unitNumber = 119,
+            type = QuestionType.FILL_IN_BLANK,
+            prompt = "Complete with during, for, or while: I met Sue ___ the interval.",
+            hint = "Diikuti noun 'the interval'.",
+            correctAnswer = "during",
+            explanationId = "Gunakan 'during' sebelum kata benda 'the interval'. Sumber: English Grammar in Use - Fifth Edition, hlm. 239 & 362.",
+            bookReference = BOOK_REF,
+            pageNumber = "hlm. 239 & 362",
+            vocabTags = listOf("during")
+        ),
+        QuizQuestion(
+            id = "egi5_u119_q22",
+            bookId = SampleDataProvider.BOOK_EGI5,
+            unitNumber = 119,
+            type = QuestionType.FILL_IN_BLANK,
+            prompt = "Complete with during, for, or while: We were stuck in a traffic jam ___ two hours.",
+            hint = "Berapa lama terjebak macet?",
+            correctAnswer = "for",
+            explanationId = "Gunakan 'for + durasi waktu' ('for two hours'). Sumber: English Grammar in Use - Fifth Edition, hlm. 239 & 362.",
+            bookReference = BOOK_REF,
+            pageNumber = "hlm. 239 & 362",
+            vocabTags = listOf("for")
+        ),
+        QuizQuestion(
+            id = "egi5_u119_q23",
+            bookId = SampleDataProvider.BOOK_EGI5,
+            unitNumber = 119,
+            type = QuestionType.FILL_IN_BLANK,
+            prompt = "Complete with during, for, or while: I met Mike ___ I was shopping.",
+            hint = "Diikuti subject + verb ('I was shopping').",
+            correctAnswer = "while",
+            explanationId = "Gunakan 'while' sebelum subject + verb. Sumber: English Grammar in Use - Fifth Edition, hlm. 239 & 362.",
+            bookReference = BOOK_REF,
+            pageNumber = "hlm. 239 & 362",
+            vocabTags = listOf("while")
+        ),
+        QuizQuestion(
+            id = "egi5_u119_q24",
+            bookId = SampleDataProvider.BOOK_EGI5,
+            unitNumber = 119,
+            type = QuestionType.FILL_IN_BLANK,
+            prompt = "Complete with during, for, or while: I learnt a lot ___ the course.",
+            hint = "Diikuti kata benda 'the course'.",
+            correctAnswer = "during",
+            explanationId = "Gunakan 'during + noun' ('during the course'). Sumber: English Grammar in Use - Fifth Edition, hlm. 239 & 362.",
+            bookReference = BOOK_REF,
+            pageNumber = "hlm. 239 & 362",
+            vocabTags = listOf("during")
+        ),
+        QuizQuestion(
+            id = "egi5_u119_q25",
+            bookId = SampleDataProvider.BOOK_EGI5,
+            unitNumber = 119,
+            type = QuestionType.FILL_IN_BLANK,
+            prompt = "Complete with during, for, or while: My phone rang ___ we were having dinner.",
+            hint = "Diikuti klausa lengkap ('we were having dinner').",
+            correctAnswer = "while",
+            explanationId = "Gunakan 'while' sebelum subject + verb. Sumber: English Grammar in Use - Fifth Edition, hlm. 239 & 362.",
+            bookReference = BOOK_REF,
+            pageNumber = "hlm. 239 & 362",
+            vocabTags = listOf("while")
+        ),
+        QuizQuestion(
+            id = "egi5_u119_q26",
+            bookId = SampleDataProvider.BOOK_EGI5,
+            unitNumber = 119,
+            type = QuestionType.FILL_IN_BLANK,
+            prompt = "Complete with during, for, or while: Nobody knows how many people were killed ___ the war.",
+            hint = "Diikuti kata benda 'the war'.",
+            correctAnswer = "during",
+            explanationId = "Gunakan 'during + noun' ('during the war'). Sumber: English Grammar in Use - Fifth Edition, hlm. 239 & 362.",
+            bookReference = BOOK_REF,
+            pageNumber = "hlm. 239 & 362",
+            vocabTags = listOf("during")
+        ),
+        QuizQuestion(
+            id = "egi5_u119_q27",
+            bookId = SampleDataProvider.BOOK_EGI5,
+            unitNumber = 119,
+            type = QuestionType.FILL_IN_BLANK,
+            prompt = "Put the verb in the correct form: I hope the weather will be good while I ___ there. (be)",
+            hint = "Present simple untuk masa depan setelah 'while' (BUKAN 'will be').",
+            correctAnswer = "am",
+            acceptedAlternatives = listOf("'m"),
+            explanationId = "Setelah 'while' untuk masa depan, gunakan present simple: 'while I'm there'. Sumber: English Grammar in Use - Fifth Edition, hlm. 238.",
+            bookReference = BOOK_REF,
+            pageNumber = "hlm. 238",
+            vocabTags = listOf("while")
+        ),
+        QuizQuestion(
+            id = "egi5_u119_q28",
+            bookId = SampleDataProvider.BOOK_EGI5,
+            unitNumber = 119,
+            type = QuestionType.FILL_IN_BLANK,
+            prompt = "Complete with during, for, or while: Please don't interrupt me ___ I'm speaking.",
+            hint = "Diikuti klausa lengkap ('I'm speaking').",
+            correctAnswer = "while",
+            explanationId = "Gunakan 'while' sebelum subject + verb. Sumber: English Grammar in Use - Fifth Edition, hlm. 238.",
+            bookReference = BOOK_REF,
+            pageNumber = "hlm. 238",
+            vocabTags = listOf("while")
+        ),
+        QuizQuestion(
+            id = "egi5_u119_q29",
+            bookId = SampleDataProvider.BOOK_EGI5,
+            unitNumber = 119,
+            type = QuestionType.FILL_IN_BLANK,
+            prompt = "Complete with during, for, or while: I didn't say anything ___ the meeting.",
+            hint = "Diikuti noun 'the meeting'.",
+            correctAnswer = "during",
+            explanationId = "Gunakan 'during + noun' ('during the meeting'). Sumber: English Grammar in Use - Fifth Edition, hlm. 238.",
+            bookReference = BOOK_REF,
+            pageNumber = "hlm. 238",
+            vocabTags = listOf("during")
+        ),
+        QuizQuestion(
+            id = "egi5_u119_q30",
+            bookId = SampleDataProvider.BOOK_EGI5,
+            unitNumber = 119,
+            type = QuestionType.FILL_IN_BLANK,
+            prompt = "Complete with during, for, or while: She's been working here ___ five years.",
+            hint = "Durasi waktu: 'five years'.",
+            correctAnswer = "for",
+            explanationId = "Gunakan 'for + durasi' ('for five years'). Sumber: English Grammar in Use - Fifth Edition, hlm. 238.",
+            bookReference = BOOK_REF,
+            pageNumber = "hlm. 238",
+            vocabTags = listOf("for")
+        )
+    )
+}

@@ -1,0 +1,250 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // Global safety net: deny everything by default.
+    match /{document=**} {
+      allow read, write: if false;
+    }
+
+    function isSignedIn() {
+      return request.auth != null;
+    }
+
+    function isOwner(userId) {
+      return isSignedIn() && request.auth.uid == userId;
+    }
+
+    function isValidId(id) {
+      return id is string && id.size() >= 1 && id.size() <= 128 && id.matches('^[a-zA-Z0-9_\\-]+$');
+    }
+
+    function incoming() {
+      return request.resource.data;
+    }
+
+    function existing() {
+      return resource.data;
+    }
+
+    function isValidTimestamp(val) {
+      return val is timestamp && val <= request.time;
+    }
+
+    function isValidDailyClaimDateValue(val) {
+      return val is string &&
+        val.size() <= 20 &&
+        (val == '' || val.matches('^[0-9]{4}-[0-9]{2}-[0-9]{2}$'));
+    }
+
+    function isValidDailyClaimDates(val) {
+      return val is map &&
+        val.size() <= 20 &&
+        val.keys().hasOnly(['daily_bonus', 'free_topup_coins']) &&
+        (!('daily_bonus' in val) || isValidDailyClaimDateValue(val.daily_bonus)) &&
+        (!('free_topup_coins' in val) || isValidDailyClaimDateValue(val.free_topup_coins));
+    }
+
+    function isValidUserProfile(data, userId) {
+      return data.userId is string && data.userId == userId &&
+        data.displayName is string && data.displayName.size() >= 1 && data.displayName.size() <= 80 &&
+        data.username is string && data.username.size() >= 1 && data.username.size() <= 40 &&
+        data.avatarPresetId is string && data.avatarPresetId.size() >= 1 && data.avatarPresetId.size() <= 40 &&
+        (!('email' in data) || (data.email is string && data.email.size() <= 120)) &&
+        (!('photoUrl' in data) || (data.photoUrl is string && data.photoUrl.size() <= 500)) &&
+        (!('streakDays' in data) || (data.streakDays is int && data.streakDays >= 0 && data.streakDays <= 10000)) &&
+        (!('lastStudyDate' in data) || (data.lastStudyDate is string && data.lastStudyDate.size() <= 20)) &&
+        (!('themeMode' in data) || (data.themeMode in ['LIGHT', 'DARK', 'SYSTEM'])) &&
+        (!('backgroundPreset' in data) || (data.backgroundPreset is string && data.backgroundPreset.size() <= 40)) &&
+        (!('scrimOpacity' in data) || (data.scrimOpacity is number && data.scrimOpacity >= 0 && data.scrimOpacity <= 1)) &&
+        (!('reminderEnabled' in data) || data.reminderEnabled is bool) &&
+        (!('reminderHour' in data) || (data.reminderHour is int && data.reminderHour >= 0 && data.reminderHour <= 23)) &&
+        (!('reminderMinute' in data) || (data.reminderMinute is int && data.reminderMinute >= 0 && data.reminderMinute <= 59)) &&
+        (!('streakSaverEnabled' in data) || data.streakSaverEnabled is bool) &&
+        (!('streakSaverHour' in data) || (data.streakSaverHour is int && data.streakSaverHour >= 0 && data.streakSaverHour <= 23)) &&
+        (!('streakSaverMinute' in data) || (data.streakSaverMinute is int && data.streakSaverMinute >= 0 && data.streakSaverMinute <= 59)) &&
+        (!('hearts' in data) || (data.hearts is int && data.hearts >= 0 && data.hearts <= 5)) &&
+        (!('lastHeartRegenMillis' in data) || (data.lastHeartRegenMillis is int && data.lastHeartRegenMillis >= 0)) &&
+        (!('unlimitedHeartsUntilMillis' in data) || (data.unlimitedHeartsUntilMillis is int && data.unlimitedHeartsUntilMillis >= 0)) &&
+        (!('coins' in data) || (data.coins is int && data.coins >= 0 && data.coins <= 10000000)) &&
+        (!('gems' in data) || (data.gems is int && data.gems >= 0 && data.gems <= 1000000)) &&
+        (!('streakFreezeCount' in data) || (data.streakFreezeCount is int && data.streakFreezeCount >= 0 && data.streakFreezeCount <= 2)) &&
+        (!('doubleCoinsCount' in data) || (data.doubleCoinsCount is int && data.doubleCoinsCount >= 0 && data.doubleCoinsCount <= 999)) &&
+        (!('fiftyFiftyCount' in data) || (data.fiftyFiftyCount is int && data.fiftyFiftyCount >= 0 && data.fiftyFiftyCount <= 999)) &&
+        (!('secondChanceCount' in data) || (data.secondChanceCount is int && data.secondChanceCount >= 0 && data.secondChanceCount <= 999)) &&
+        (!('grammarHintCount' in data) || (data.grammarHintCount is int && data.grammarHintCount >= 0 && data.grammarHintCount <= 999)) &&
+        (!('activeStudyDates' in data) || (data.activeStudyDates is list && data.activeStudyDates.size() <= 60)) &&
+        (!('frozenDates' in data) || (data.frozenDates is list && data.frozenDates.size() <= 30)) &&
+        (!('lastDailyBonusDate' in data) || (data.lastDailyBonusDate is string && data.lastDailyBonusDate.size() <= 20)) &&
+        (!('dailyClaimDates' in data) || isValidDailyClaimDates(data.dailyClaimDates)) &&
+        (!('uiClickSoundEnabled' in data) || data.uiClickSoundEnabled is bool) &&
+        (!('quizRewardSoundEnabled' in data) || data.quizRewardSoundEnabled is bool) &&
+        (!('visualAnimationsEnabled' in data) || data.visualAnimationsEnabled is bool) &&
+        (!('hapticFeedbackEnabled' in data) || data.hapticFeedbackEnabled is bool) &&
+        isValidTimestamp(data.createdAt) &&
+        isValidTimestamp(data.updatedAt);
+    }
+
+    function isValidUnitProgress(data) {
+      return data.bookId is string && data.bookId.size() >= 1 && data.bookId.size() <= 50 &&
+        data.unitNumber is int && data.unitNumber >= 1 && data.unitNumber <= 500 &&
+        data.bestScore is int && data.bestScore >= 0 && data.bestScore <= 100 &&
+        data.lastScore is int && data.lastScore >= 0 && data.lastScore <= 100 &&
+        data.attemptsCount is int && data.attemptsCount >= 0 && data.attemptsCount <= 10000 &&
+        data.mastered is bool &&
+        (!('totalQuestions' in data) || (data.totalQuestions is int && data.totalQuestions >= 0 && data.totalQuestions <= 500)) &&
+        (!('lastAttemptAt' in data) || isValidTimestamp(data.lastAttemptAt)) &&
+        isValidTimestamp(data.createdAt) &&
+        isValidTimestamp(data.updatedAt);
+    }
+
+    function isValidQuizAttempt(data) {
+      return data.bookId is string && data.bookId.size() >= 1 && data.bookId.size() <= 50 &&
+        data.bookTitle is string && data.bookTitle.size() >= 1 && data.bookTitle.size() <= 120 &&
+        data.unitNumber is int && data.unitNumber >= 0 && data.unitNumber <= 500 &&
+        data.unitTitle is string && data.unitTitle.size() >= 1 && data.unitTitle.size() <= 120 &&
+        data.mode in ['UNIT_QUIZ', 'VOCAB_QUIZ'] &&
+        data.scorePercent is int && data.scorePercent >= 0 && data.scorePercent <= 100 &&
+        data.correctCount is int && data.correctCount >= 0 && data.correctCount <= 500 &&
+        data.totalQuestions is int && data.totalQuestions >= 1 && data.totalQuestions <= 500 &&
+        data.durationSeconds is int && data.durationSeconds >= 0 && data.durationSeconds <= 86400 &&
+        data.answers is list && data.answers.size() <= 100 && (data.answers.size() == 0 || data.answers[0] is map) &&
+        isValidTimestamp(data.createdAt);
+    }
+
+    function isValidVocabularyEntry(data) {
+      return data.wordOrPhrase is string && data.wordOrPhrase.size() >= 1 && data.wordOrPhrase.size() <= 200 &&
+        data.translationId is string && data.translationId.size() >= 1 && data.translationId.size() <= 400 &&
+        data.contextSentence is string && data.contextSentence.size() <= 600 &&
+        (!('grammarNote' in data) || (data.grammarNote is string && data.grammarNote.size() <= 600)) &&
+        (!('partOfSpeech' in data) || (data.partOfSpeech is string && data.partOfSpeech.size() <= 40)) &&
+        data.bookId is string && data.bookId.size() >= 1 && data.bookId.size() <= 50 &&
+        data.bookTitle is string && data.bookTitle.size() >= 1 && data.bookTitle.size() <= 120 &&
+        data.unitNumber is int && data.unitNumber >= 0 && data.unitNumber <= 500 &&
+        data.source in ['OFFLINE_DICT', 'AI_CONTEXT', 'USER'] &&
+        data.mastered is bool &&
+        data.correctStreak is int && data.correctStreak >= 0 && data.correctStreak <= 1000 &&
+        isValidTimestamp(data.createdAt) &&
+        isValidTimestamp(data.updatedAt);
+    }
+
+    match /users/{userId} {
+      allow get: if isOwner(userId) && isValidId(userId);
+      allow list: if isOwner(userId);
+
+      allow create: if isOwner(userId) &&
+        isValidId(userId) &&
+        isValidUserProfile(incoming(), userId) &&
+        incoming().keys().hasAll(['userId', 'displayName', 'username', 'avatarPresetId', 'createdAt', 'updatedAt']) &&
+        incoming().keys().hasOnly([
+          'userId', 'displayName', 'username', 'email', 'avatarPresetId', 'photoUrl',
+          'streakDays', 'lastStudyDate', 'themeMode', 'backgroundPreset', 'scrimOpacity',
+          'reminderEnabled', 'reminderHour', 'reminderMinute',
+          'streakSaverEnabled', 'streakSaverHour', 'streakSaverMinute',
+          'hearts', 'lastHeartRegenMillis', 'unlimitedHeartsUntilMillis',
+          'coins', 'gems', 'streakFreezeCount',
+          'doubleCoinsCount', 'fiftyFiftyCount', 'secondChanceCount', 'grammarHintCount',
+          'activeStudyDates', 'frozenDates', 'lastDailyBonusDate', 'dailyClaimDates',
+          'uiClickSoundEnabled', 'quizRewardSoundEnabled', 'visualAnimationsEnabled', 'hapticFeedbackEnabled',
+          'createdAt', 'updatedAt'
+        ]);
+
+      allow update: if isOwner(userId) &&
+        isValidId(userId) &&
+        isValidUserProfile(incoming(), userId) &&
+        incoming().userId == existing().userId &&
+        incoming().createdAt == existing().createdAt &&
+        incoming().diff(existing()).affectedKeys().hasOnly([
+          'displayName', 'username', 'email', 'avatarPresetId', 'photoUrl',
+          'streakDays', 'lastStudyDate', 'themeMode', 'backgroundPreset', 'scrimOpacity',
+          'reminderEnabled', 'reminderHour', 'reminderMinute',
+          'streakSaverEnabled', 'streakSaverHour', 'streakSaverMinute',
+          'hearts', 'lastHeartRegenMillis', 'unlimitedHeartsUntilMillis',
+          'coins', 'gems', 'streakFreezeCount',
+          'doubleCoinsCount', 'fiftyFiftyCount', 'secondChanceCount', 'grammarHintCount',
+          'activeStudyDates', 'frozenDates', 'lastDailyBonusDate', 'dailyClaimDates',
+          'uiClickSoundEnabled', 'quizRewardSoundEnabled', 'visualAnimationsEnabled', 'hapticFeedbackEnabled',
+          'updatedAt'
+        ]);
+
+      allow delete: if isOwner(userId) && isValidId(userId);
+
+      match /unitProgress/{progressDocId} {
+        allow get: if isOwner(userId) && isValidId(progressDocId);
+        allow list: if isOwner(userId);
+
+        allow create: if isOwner(userId) &&
+          isValidId(progressDocId) &&
+          isValidUnitProgress(incoming()) &&
+          incoming().keys().hasAll(['bookId', 'unitNumber', 'bestScore', 'lastScore', 'attemptsCount', 'mastered', 'createdAt', 'updatedAt']) &&
+          incoming().keys().hasOnly([
+            'bookId', 'unitNumber', 'bestScore', 'lastScore', 'attemptsCount',
+            'totalQuestions', 'mastered', 'lastAttemptAt', 'createdAt', 'updatedAt'
+          ]);
+
+        allow update: if isOwner(userId) &&
+          isValidId(progressDocId) &&
+          isValidUnitProgress(incoming()) &&
+          incoming().bookId == existing().bookId &&
+          incoming().unitNumber == existing().unitNumber &&
+          incoming().createdAt == existing().createdAt &&
+          incoming().diff(existing()).affectedKeys().hasOnly([
+            'bestScore', 'lastScore', 'attemptsCount', 'totalQuestions',
+            'mastered', 'lastAttemptAt', 'updatedAt'
+          ]);
+
+        allow delete: if isOwner(userId) && isValidId(progressDocId);
+      }
+
+      match /quizAttempts/{attemptId} {
+        allow get: if isOwner(userId) && isValidId(attemptId);
+        allow list: if isOwner(userId);
+
+        allow create: if isOwner(userId) &&
+          isValidId(attemptId) &&
+          isValidQuizAttempt(incoming()) &&
+          incoming().keys().hasAll([
+            'bookId', 'bookTitle', 'unitNumber', 'unitTitle', 'mode',
+            'scorePercent', 'correctCount', 'totalQuestions', 'durationSeconds', 'answers', 'createdAt'
+          ]) &&
+          incoming().keys().hasOnly([
+            'bookId', 'bookTitle', 'unitNumber', 'unitTitle', 'mode',
+            'scorePercent', 'correctCount', 'totalQuestions', 'durationSeconds', 'answers', 'createdAt'
+          ]);
+
+        // Quiz attempts are immutable historical logs; allow delete by owner only.
+        allow update: if false;
+        allow delete: if isOwner(userId) && isValidId(attemptId);
+      }
+
+      match /vocabulary/{vocabId} {
+        allow get: if isOwner(userId) && isValidId(vocabId);
+        allow list: if isOwner(userId);
+
+        allow create: if isOwner(userId) &&
+          isValidId(vocabId) &&
+          isValidVocabularyEntry(incoming()) &&
+          incoming().keys().hasAll([
+            'wordOrPhrase', 'translationId', 'contextSentence', 'bookId', 'bookTitle',
+            'unitNumber', 'source', 'mastered', 'correctStreak', 'createdAt', 'updatedAt'
+          ]) &&
+          incoming().keys().hasOnly([
+            'wordOrPhrase', 'translationId', 'contextSentence', 'grammarNote', 'partOfSpeech',
+            'bookId', 'bookTitle', 'unitNumber', 'source', 'mastered', 'correctStreak',
+            'createdAt', 'updatedAt'
+          ]);
+
+        allow update: if isOwner(userId) &&
+          isValidId(vocabId) &&
+          isValidVocabularyEntry(incoming()) &&
+          incoming().createdAt == existing().createdAt &&
+          incoming().diff(existing()).affectedKeys().hasOnly([
+            'wordOrPhrase', 'translationId', 'contextSentence', 'grammarNote', 'partOfSpeech',
+            'bookId', 'bookTitle', 'unitNumber', 'source', 'mastered', 'correctStreak', 'updatedAt'
+          ]);
+
+        allow delete: if isOwner(userId) && isValidId(vocabId);
+      }
+    }
+  }
+}

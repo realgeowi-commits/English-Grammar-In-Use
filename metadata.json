@@ -1,0 +1,8 @@
+{
+  "name": "Remix English Grammar Learn",
+  "description": "Aplikasi belajar bahasa Inggris modern dengan kuis grammar \u0026 kosakata per buku dan unit, Tap-to-Translate hybrid, Vocabulary Bank, ekspor CSV/HTML, dan sinkronisasi cloud.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

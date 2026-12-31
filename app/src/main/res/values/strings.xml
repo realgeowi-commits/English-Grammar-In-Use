@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">English Grammar Learn</string>
+    <string name="tap_to_translate_disabled_hint">Fitur terjemahan dinonaktifkan pada soal terjemahan</string>
+</resources>

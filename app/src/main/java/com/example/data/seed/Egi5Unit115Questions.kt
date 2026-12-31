@@ -1,0 +1,443 @@
+package com.example.data.seed
+
+import com.example.domain.model.QuestionType
+import com.example.domain.model.QuizQuestion
+
+/**
+ * Bank soal Unit 115 (Bagian 1) — English Grammar in Use - Fifth Edition, hlm. 230–231 & kunci hlm. 361.
+ * unless / as long as / provided
+ * Berisi 15 Pilihan Ganda + 15 Isi Bagian Kosong = 30 soal.
+ */
+internal object Egi5Unit115Questions {
+
+    private const val BOOK_REF = "English Grammar in Use - Fifth Edition"
+
+    val questions: List<QuizQuestion> = listOf(
+        // --- 15 MULTIPLE CHOICE ---
+        QuizQuestion(
+            id = "egi5_u115_q1",
+            bookId = SampleDataProvider.BOOK_EGI5,
+            unitNumber = 115,
+            type = QuestionType.MULTIPLE_CHOICE,
+            prompt = "You can't go in ___ you are a member.",
+            hint = "Bermakna 'kecuali jika' (= except if).",
+            options = listOf("unless", "as long as", "provided", "in case"),
+            correctAnswer = "unless",
+            explanationId = "'unless' berarti 'kecuali jika' (except if): 'You can't go in unless you are a member.' Sumber: English Grammar in Use - Fifth Edition, hlm. 230.",
+            bookReference = BOOK_REF,
+            pageNumber = "hlm. 230",
+            vocabTags = listOf("unless")
+        ),
+        QuizQuestion(
+            id = "egi5_u115_q2",
+            bookId = SampleDataProvider.BOOK_EGI5,
+            unitNumber = 115,
+            type = QuestionType.MULTIPLE_CHOICE,
+            prompt = "I'll see you tomorrow ___ I have to work late.",
+            hint = "Kecuali jika saya harus lembur.",
+            options = listOf("provided", "as long as", "unless", "so long as"),
+            correctAnswer = "unless",
+            explanationId = "Gunakan 'unless' untuk pengecualian: 'unless I have to work late' (= if I don't have to work late). Sumber: English Grammar in Use - Fifth Edition, hlm. 230.",
+            bookReference = BOOK_REF,
+            pageNumber = "hlm. 230",
+            vocabTags = listOf("unless")
+        ),
+        QuizQuestion(
+            id = "egi5_u115_q3",
+            bookId = SampleDataProvider.BOOK_EGI5,
+            unitNumber = 115,
+            type = QuestionType.MULTIPLE_CHOICE,
+            prompt = "Which sentence has the SAME meaning as 'Unless we leave now, we'll be late'?",
+            hint = "'unless' ≈ 'if ... not'.",
+            options = listOf(
+                "If we leave now, we'll be late.",
+                "If we don't leave now, we'll be late.",
+                "As long as we don't leave now, we won't be late.",
+                "Providing we leave now, we'll be late."
+            ),
+            correctAnswer = "If we don't leave now, we'll be late.",
+            explanationId = "'Unless we leave now' sama artinya dengan 'If we don't leave now'. Sumber: English Grammar in Use - Fifth Edition, hlm. 230.",
+            bookReference = BOOK_REF,
+            pageNumber = "hlm. 230",
+            vocabTags = listOf("unless")
+        ),
+        QuizQuestion(
+            id = "egi5_u115_q4",
+            bookId = SampleDataProvider.BOOK_EGI5,
+            unitNumber = 115,
+            type = QuestionType.MULTIPLE_CHOICE,
+            prompt = "You can borrow my car ___ you promise not to drive too fast.",
+            hint = "Bermakna 'asalkan / dengan syarat'.",
+            options = listOf("unless", "as long as", "in case of", "despite"),
+            correctAnswer = "as long as",
+            explanationId = "'as long as' (atau 'so long as') berarti 'asalkan / dengan syarat'. Sumber: English Grammar in Use - Fifth Edition, hlm. 230.",
+            bookReference = BOOK_REF,
+            pageNumber = "hlm. 230",
+            vocabTags = listOf("as long as")
+        ),
+        QuizQuestion(
+            id = "egi5_u115_q5",
+            bookId = SampleDataProvider.BOOK_EGI5,
+            unitNumber = 115,
+            type = QuestionType.MULTIPLE_CHOICE,
+            prompt = "Travelling by car is convenient ___ you have somewhere to park.",
+            hint = "Bermakna 'dengan syarat bahwa' (setara 'as long as').",
+            options = listOf("unless", "provided that", "even though", "in case of"),
+            correctAnswer = "provided that",
+            explanationId = "'provided (that)' dan 'providing (that)' berarti 'asalkan / dengan syarat'. Sumber: English Grammar in Use - Fifth Edition, hlm. 230.",
+            bookReference = BOOK_REF,
+            pageNumber = "hlm. 230",
+            vocabTags = listOf("provided that")
+        ),
+        QuizQuestion(
+            id = "egi5_u115_q6",
+            bookId = SampleDataProvider.BOOK_EGI5,
+            unitNumber = 115,
+            type = QuestionType.MULTIPLE_CHOICE,
+            prompt = "Choose the CORRECT sentence:",
+            hint = "Setelah 'unless' untuk masa depan, gunakan PRESENT SIMPLE (JANGAN 'will').",
+            options = listOf(
+                "I'm not going out unless it will stop raining.",
+                "I'm not going out unless it stops raining.",
+                "I'm not going out unless it doesn't stop raining.",
+                "I'm not going out unless it stopped raining."
+            ),
+            correctAnswer = "I'm not going out unless it stops raining.",
+            explanationId = "Gunakan present simple (bukan 'will' dan tanpa 'not' ganda) setelah 'unless': 'unless it stops raining'. Sumber: English Grammar in Use - Fifth Edition, hlm. 230.",
+            bookReference = BOOK_REF,
+            pageNumber = "hlm. 230",
+            vocabTags = listOf("unless")
+        ),
+        QuizQuestion(
+            id = "egi5_u115_q7",
+            bookId = SampleDataProvider.BOOK_EGI5,
+            unitNumber = 115,
+            type = QuestionType.MULTIPLE_CHOICE,
+            prompt = "___ the weather is good, we're going to have a picnic tomorrow.",
+            hint = "Syarat positif: 'asalkan cuacanya bagus'.",
+            options = listOf("Unless", "Providing", "In case of", "Despite"),
+            correctAnswer = "Providing",
+            explanationId = "'Providing (that)' berarti 'asalkan' dan diikuti present simple ('is') untuk masa depan. Sumber: English Grammar in Use - Fifth Edition, hlm. 230.",
+            bookReference = BOOK_REF,
+            pageNumber = "hlm. 230",
+            vocabTags = listOf("providing")
+        ),
+        QuizQuestion(
+            id = "egi5_u115_q8",
+            bookId = SampleDataProvider.BOOK_EGI5,
+            unitNumber = 115,
+            type = QuestionType.MULTIPLE_CHOICE,
+            prompt = "You won't pass the exam ___ you try a bit harder.",
+            hint = "Kecuali jika kamu berusaha sedikit lebih keras.",
+            options = listOf("as long as", "provided", "unless", "so long as"),
+            correctAnswer = "unless",
+            explanationId = "Gunakan 'unless' untuk menyatakan syarat negatif (= if you don't try a bit harder). Sumber: English Grammar in Use - Fifth Edition, hlm. 231 & 361.",
+            bookReference = BOOK_REF,
+            pageNumber = "hlm. 231 & 361",
+            vocabTags = listOf("unless")
+        ),
+        QuizQuestion(
+            id = "egi5_u115_q9",
+            bookId = SampleDataProvider.BOOK_EGI5,
+            unitNumber = 115,
+            type = QuestionType.MULTIPLE_CHOICE,
+            prompt = "The dog won't chase you ___ you move suddenly.",
+            hint = "Anjing tidak akan mengejar kecuali jika kamu bergerak tiba-tiba.",
+            options = listOf("providing", "as long as", "unless", "provided that"),
+            correctAnswer = "unless",
+            explanationId = "'unless you move suddenly' = kecuali jika kamu bergerak tiba-tiba. Sumber: English Grammar in Use - Fifth Edition, hlm. 231 & 361.",
+            bookReference = BOOK_REF,
+            pageNumber = "hlm. 231 & 361",
+            vocabTags = listOf("unless")
+        ),
+        QuizQuestion(
+            id = "egi5_u115_q10",
+            bookId = SampleDataProvider.BOOK_EGI5,
+            unitNumber = 115,
+            type = QuestionType.MULTIPLE_CHOICE,
+            prompt = "We're going to the beach tomorrow ___ the weather is bad.",
+            hint = "Perhatikan kata 'bad' (buruk) → kecuali jika cuacanya buruk.",
+            options = listOf("unless", "providing", "as long as", "provided that"),
+            correctAnswer = "unless",
+            explanationId = "Karena kondisinya negatif ('the weather is bad'), gunakan 'unless'. Jika kondisinya positif ('good'), gunakan 'providing / as long as'. Sumber: English Grammar in Use - Fifth Edition, hlm. 231 & 361.",
+            bookReference = BOOK_REF,
+            pageNumber = "hlm. 231 & 361",
+            vocabTags = listOf("unless")
+        ),
+        QuizQuestion(
+            id = "egi5_u115_q11",
+            bookId = SampleDataProvider.BOOK_EGI5,
+            unitNumber = 115,
+            type = QuestionType.MULTIPLE_CHOICE,
+            prompt = "We're going to the beach tomorrow ___ the weather is good.",
+            hint = "Perhatikan kata 'good' (bagus) → asalkan cuacanya bagus.",
+            options = listOf("unless", "providing", "although", "despite"),
+            correctAnswer = "providing",
+            explanationId = "Gunakan 'providing' (atau 'as long as / provided') untuk syarat positif: 'providing the weather is good'. Sumber: English Grammar in Use - Fifth Edition, hlm. 231 & 361.",
+            bookReference = BOOK_REF,
+            pageNumber = "hlm. 231 & 361",
+            vocabTags = listOf("providing")
+        ),
+        QuizQuestion(
+            id = "egi5_u115_q12",
+            bookId = SampleDataProvider.BOOK_EGI5,
+            unitNumber = 115,
+            type = QuestionType.MULTIPLE_CHOICE,
+            prompt = "Children are not allowed to use the swimming pool ___ they are with an adult.",
+            hint = "Kecuali jika mereka bersama orang dewasa.",
+            options = listOf("as long as", "provided", "unless", "in case of"),
+            correctAnswer = "unless",
+            explanationId = "'unless they are with an adult' = kecuali jika bersama orang dewasa. Sumber: English Grammar in Use - Fifth Edition, hlm. 231 & 361.",
+            bookReference = BOOK_REF,
+            pageNumber = "hlm. 231 & 361",
+            vocabTags = listOf("unless")
+        ),
+        QuizQuestion(
+            id = "egi5_u115_q13",
+            bookId = SampleDataProvider.BOOK_EGI5,
+            unitNumber = 115,
+            type = QuestionType.MULTIPLE_CHOICE,
+            prompt = "You can stay here ___ you keep quiet.",
+            hint = "Syarat positif: 'so long as' = asalkan.",
+            options = listOf("unless", "so long as", "despite", "in case of"),
+            correctAnswer = "so long as",
+            explanationId = "'so long as' sama maknanya dengan 'as long as' (= asalkan / dengan syarat). Sumber: English Grammar in Use - Fifth Edition, hlm. 230.",
+            bookReference = BOOK_REF,
+            pageNumber = "hlm. 230",
+            vocabTags = listOf("so long as")
+        ),
+        QuizQuestion(
+            id = "egi5_u115_q14",
+            bookId = SampleDataProvider.BOOK_EGI5,
+            unitNumber = 115,
+            type = QuestionType.MULTIPLE_CHOICE,
+            prompt = "Which sentence is INCORRECT?",
+            hint = "Cari kalimat yang memakai 'will' setelah 'provided' atau 'unless'.",
+            options = listOf(
+                "You can borrow the book as long as you return it tomorrow.",
+                "Providing the weather will be good, we'll have a picnic.",
+                "I'll be there unless my train is delayed.",
+                "Provided you have a ticket, you may enter."
+            ),
+            correctAnswer = "Providing the weather will be good, we'll have a picnic.",
+            explanationId = "Jangan gunakan 'will' setelah 'providing / provided / as long as / unless' untuk masa depan. Seharusnya 'Providing the weather is good'. Sumber: English Grammar in Use - Fifth Edition, hlm. 230.",
+            bookReference = BOOK_REF,
+            pageNumber = "hlm. 230",
+            vocabTags = listOf("providing")
+        ),
+        QuizQuestion(
+            id = "egi5_u115_q15",
+            bookId = SampleDataProvider.BOOK_EGI5,
+            unitNumber = 115,
+            type = QuestionType.MULTIPLE_CHOICE,
+            prompt = "___ you pay now, you can get a 10% discount.",
+            hint = "Dengan syarat kamu membayar sekarang.",
+            options = listOf("Unless", "Provided that", "In case of", "Although"),
+            correctAnswer = "Provided that",
+            explanationId = "'Provided that' digunakan untuk menyatakan syarat yang memberikan hasil positif (diskon 10%). Sumber: English Grammar in Use - Fifth Edition, hlm. 230.",
+            bookReference = BOOK_REF,
+            pageNumber = "hlm. 230",
+            vocabTags = listOf("provided that")
+        ),
+
+        // --- 15 FILL IN THE BLANK ---
+        QuizQuestion(
+            id = "egi5_u115_q16",
+            bookId = SampleDataProvider.BOOK_EGI5,
+            unitNumber = 115,
+            type = QuestionType.FILL_IN_BLANK,
+            prompt = "Complete with unless or as long as: You can't go in ___ you are a member.",
+            hint = "Bermakna 'kecuali jika'.",
+            correctAnswer = "unless",
+            explanationId = "'unless' berarti 'kecuali jika' (except if). Sumber: English Grammar in Use - Fifth Edition, hlm. 230.",
+            bookReference = BOOK_REF,
+            pageNumber = "hlm. 230",
+            vocabTags = listOf("unless")
+        ),
+        QuizQuestion(
+            id = "egi5_u115_q17",
+            bookId = SampleDataProvider.BOOK_EGI5,
+            unitNumber = 115,
+            type = QuestionType.FILL_IN_BLANK,
+            prompt = "Complete with unless or as long as: I'll see you tomorrow ___ I have to work late.",
+            hint = "Kecuali jika saya harus lembur.",
+            correctAnswer = "unless",
+            explanationId = "Gunakan 'unless' untuk pengecualian dari rencana. Sumber: English Grammar in Use - Fifth Edition, hlm. 230.",
+            bookReference = BOOK_REF,
+            pageNumber = "hlm. 230",
+            vocabTags = listOf("unless")
+        ),
+        QuizQuestion(
+            id = "egi5_u115_q18",
+            bookId = SampleDataProvider.BOOK_EGI5,
+            unitNumber = 115,
+            type = QuestionType.FILL_IN_BLANK,
+            prompt = "Complete with unless or as long as: You can borrow my car ___ you promise not to drive too fast.",
+            hint = "Bermakna 'asalkan / dengan syarat'.",
+            correctAnswer = "as long as",
+            acceptedAlternatives = listOf("so long as", "provided", "provided that", "providing", "providing that"),
+            explanationId = "'as long as / so long as / provided / providing' berarti 'asalkan'. Sumber: English Grammar in Use - Fifth Edition, hlm. 230.",
+            bookReference = BOOK_REF,
+            pageNumber = "hlm. 230",
+            vocabTags = listOf("as long as")
+        ),
+        QuizQuestion(
+            id = "egi5_u115_q19",
+            bookId = SampleDataProvider.BOOK_EGI5,
+            unitNumber = 115,
+            type = QuestionType.FILL_IN_BLANK,
+            prompt = "Complete with one word: Travelling by car is convenient ___ you have somewhere to park.",
+            hint = "Satu kata bermakna 'asalkan / dengan syarat' (p...).",
+            correctAnswer = "provided",
+            acceptedAlternatives = listOf("providing"),
+            explanationId = "'provided (that)' atau 'providing (that)' berarti 'dengan syarat'. Sumber: English Grammar in Use - Fifth Edition, hlm. 230.",
+            bookReference = BOOK_REF,
+            pageNumber = "hlm. 230",
+            vocabTags = listOf("provided")
+        ),
+        QuizQuestion(
+            id = "egi5_u115_q20",
+            bookId = SampleDataProvider.BOOK_EGI5,
+            unitNumber = 115,
+            type = QuestionType.FILL_IN_BLANK,
+            prompt = "Put the verb in the correct form: I'm not going out unless it ___ raining. (stop)",
+            hint = "Present simple orang ketiga tunggal (BUKAN 'will stop').",
+            correctAnswer = "stops",
+            explanationId = "Gunakan present simple setelah 'unless' untuk masa depan: 'unless it stops raining'. Sumber: English Grammar in Use - Fifth Edition, hlm. 230.",
+            bookReference = BOOK_REF,
+            pageNumber = "hlm. 230",
+            vocabTags = listOf("unless")
+        ),
+        QuizQuestion(
+            id = "egi5_u115_q21",
+            bookId = SampleDataProvider.BOOK_EGI5,
+            unitNumber = 115,
+            type = QuestionType.FILL_IN_BLANK,
+            prompt = "Put the verb in the correct form: Providing the weather ___ good, we're going to have a picnic tomorrow. (be)",
+            hint = "Present simple dari 'be' untuk 'the weather'.",
+            correctAnswer = "is",
+            explanationId = "Jangan gunakan 'will be' setelah 'providing'. Gunakan present simple 'is'. Sumber: English Grammar in Use - Fifth Edition, hlm. 230.",
+            bookReference = BOOK_REF,
+            pageNumber = "hlm. 230",
+            vocabTags = listOf("providing")
+        ),
+        QuizQuestion(
+            id = "egi5_u115_q22",
+            bookId = SampleDataProvider.BOOK_EGI5,
+            unitNumber = 115,
+            type = QuestionType.FILL_IN_BLANK,
+            prompt = "Complete with unless or providing: You won't pass the exam ___ you try a bit harder.",
+            hint = "Kecuali jika kamu berusaha lebih keras.",
+            correctAnswer = "unless",
+            explanationId = "Gunakan 'unless' untuk syarat negatif (= if you don't try harder). Sumber: English Grammar in Use - Fifth Edition, hlm. 231 & 361.",
+            bookReference = BOOK_REF,
+            pageNumber = "hlm. 231 & 361",
+            vocabTags = listOf("unless")
+        ),
+        QuizQuestion(
+            id = "egi5_u115_q23",
+            bookId = SampleDataProvider.BOOK_EGI5,
+            unitNumber = 115,
+            type = QuestionType.FILL_IN_BLANK,
+            prompt = "Complete with unless or providing: The dog won't chase you ___ you move suddenly.",
+            hint = "Kecuali jika kamu bergerak tiba-tiba.",
+            correctAnswer = "unless",
+            explanationId = "Gunakan 'unless' untuk pengecualian ('unless you move suddenly'). Sumber: English Grammar in Use - Fifth Edition, hlm. 231 & 361.",
+            bookReference = BOOK_REF,
+            pageNumber = "hlm. 231 & 361",
+            vocabTags = listOf("unless")
+        ),
+        QuizQuestion(
+            id = "egi5_u115_q24",
+            bookId = SampleDataProvider.BOOK_EGI5,
+            unitNumber = 115,
+            type = QuestionType.FILL_IN_BLANK,
+            prompt = "Complete with unless or providing: We're going to the beach tomorrow ___ the weather is bad.",
+            hint = "Kata sifatnya 'bad' → kecuali jika.",
+            correctAnswer = "unless",
+            explanationId = "Gunakan 'unless' sebelum 'the weather is bad'. Sumber: English Grammar in Use - Fifth Edition, hlm. 231 & 361.",
+            bookReference = BOOK_REF,
+            pageNumber = "hlm. 231 & 361",
+            vocabTags = listOf("unless")
+        ),
+        QuizQuestion(
+            id = "egi5_u115_q25",
+            bookId = SampleDataProvider.BOOK_EGI5,
+            unitNumber = 115,
+            type = QuestionType.FILL_IN_BLANK,
+            prompt = "Complete with unless or providing: We're going to the beach tomorrow ___ the weather is good.",
+            hint = "Kata sifatnya 'good' → asalkan.",
+            correctAnswer = "providing",
+            acceptedAlternatives = listOf("provided", "as long as", "so long as"),
+            explanationId = "Gunakan 'providing' (atau 'provided / as long as') sebelum 'the weather is good'. Sumber: English Grammar in Use - Fifth Edition, hlm. 231 & 361.",
+            bookReference = BOOK_REF,
+            pageNumber = "hlm. 231 & 361",
+            vocabTags = listOf("providing")
+        ),
+        QuizQuestion(
+            id = "egi5_u115_q26",
+            bookId = SampleDataProvider.BOOK_EGI5,
+            unitNumber = 115,
+            type = QuestionType.FILL_IN_BLANK,
+            prompt = "Complete with unless or as long as: Children are not allowed to use the swimming pool ___ they are with an adult.",
+            hint = "Kecuali jika mereka bersama orang dewasa.",
+            correctAnswer = "unless",
+            explanationId = "Gunakan 'unless' untuk menyatakan syarat pengecualian. Sumber: English Grammar in Use - Fifth Edition, hlm. 231 & 361.",
+            bookReference = BOOK_REF,
+            pageNumber = "hlm. 231 & 361",
+            vocabTags = listOf("unless")
+        ),
+        QuizQuestion(
+            id = "egi5_u115_q27",
+            bookId = SampleDataProvider.BOOK_EGI5,
+            unitNumber = 115,
+            type = QuestionType.FILL_IN_BLANK,
+            prompt = "Rewrite using one word instead of 'If we don't': ___ we leave now, we'll be late.",
+            hint = "Padanan satu kata untuk 'If ... not'.",
+            correctAnswer = "Unless",
+            explanationId = "'Unless we leave now' = 'If we don't leave now'. Sumber: English Grammar in Use - Fifth Edition, hlm. 230.",
+            bookReference = BOOK_REF,
+            pageNumber = "hlm. 230",
+            vocabTags = listOf("unless")
+        ),
+        QuizQuestion(
+            id = "egi5_u115_q28",
+            bookId = SampleDataProvider.BOOK_EGI5,
+            unitNumber = 115,
+            type = QuestionType.FILL_IN_BLANK,
+            prompt = "Complete with three words (similar to as long as): You can stay here ___ you keep quiet. (so ...)",
+            hint = "Dimulai dengan 'so ...'",
+            correctAnswer = "so long as",
+            explanationId = "'so long as' memiliki makna yang sama dengan 'as long as'. Sumber: English Grammar in Use - Fifth Edition, hlm. 230.",
+            bookReference = BOOK_REF,
+            pageNumber = "hlm. 230",
+            vocabTags = listOf("so long as")
+        ),
+        QuizQuestion(
+            id = "egi5_u115_q29",
+            bookId = SampleDataProvider.BOOK_EGI5,
+            unitNumber = 115,
+            type = QuestionType.FILL_IN_BLANK,
+            prompt = "Put the verb in the correct form: We won't start the meeting unless everyone ___. (arrive)",
+            hint = "Present simple orang ketiga tunggal untuk 'everyone'.",
+            correctAnswer = "arrives",
+            explanationId = "Gunakan present simple 'arrives' (bukan 'will arrive') setelah 'unless'. Sumber: English Grammar in Use - Fifth Edition, hlm. 230.",
+            bookReference = BOOK_REF,
+            pageNumber = "hlm. 230",
+            vocabTags = listOf("unless")
+        ),
+        QuizQuestion(
+            id = "egi5_u115_q30",
+            bookId = SampleDataProvider.BOOK_EGI5,
+            unitNumber = 115,
+            type = QuestionType.FILL_IN_BLANK,
+            prompt = "Put the verb in the correct form: You can borrow my phone as long as you ___ it back soon. (give)",
+            hint = "Present simple untuk masa depan setelah 'as long as'.",
+            correctAnswer = "give",
+            explanationId = "Setelah 'as long as', selalu gunakan bentuk present ('give'), bukan 'will give'. Sumber: English Grammar in Use - Fifth Edition, hlm. 230.",
+            bookReference = BOOK_REF,
+            pageNumber = "hlm. 230",
+            vocabTags = listOf("as long as")
+        )
+    )
+}

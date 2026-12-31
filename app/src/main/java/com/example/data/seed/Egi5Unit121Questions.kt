@@ -1,0 +1,440 @@
+package com.example.data.seed
+
+import com.example.domain.model.QuestionType
+import com.example.domain.model.QuizQuestion
+
+/**
+ * Bank soal Unit 121 (Bagian 1) — English Grammar in Use - Fifth Edition, hlm. 242–243 & kunci hlm. 362.
+ * at/on/in (time)
+ * Berisi 15 Pilihan Ganda + 15 Isi Bagian Kosong = 30 soal.
+ */
+internal object Egi5Unit121Questions {
+
+    private const val BOOK_REF = "English Grammar in Use - Fifth Edition"
+
+    val questions: List<QuizQuestion> = listOf(
+        // --- 15 MULTIPLE CHOICE ---
+        QuizQuestion(
+            id = "egi5_u121_q1",
+            bookId = SampleDataProvider.BOOK_EGI5,
+            unitNumber = 121,
+            type = QuestionType.MULTIPLE_CHOICE,
+            prompt = "Mozart was born in Salzburg ___ 1756.",
+            hint = "Tahun menggunakan preposisi untuk periode panjang.",
+            options = listOf("in", "on", "at", "by"),
+            correctAnswer = "in",
+            explanationId = "Gunakan 'in' untuk tahun dan periode panjang seperti bulan, musim, dan abad: 'in 1756'. Sumber: English Grammar in Use - Fifth Edition, hlm. 242–243 & 362.",
+            bookReference = BOOK_REF,
+            pageNumber = "hlm. 242–243 & 362",
+            vocabTags = listOf("in", "time")
+        ),
+        QuizQuestion(
+            id = "egi5_u121_q2",
+            bookId = SampleDataProvider.BOOK_EGI5,
+            unitNumber = 121,
+            type = QuestionType.MULTIPLE_CHOICE,
+            prompt = "I've been invited to a wedding ___ 14 February.",
+            hint = "Tanggal spesifik selalu memakai preposisi yang sama dengan hari.",
+            options = listOf("in", "at", "on", "to"),
+            correctAnswer = "on",
+            explanationId = "Gunakan 'on' untuk hari dan tanggal: 'on 14 February'. Sumber: English Grammar in Use - Fifth Edition, hlm. 242–243 & 362.",
+            bookReference = BOOK_REF,
+            pageNumber = "hlm. 242–243 & 362",
+            vocabTags = listOf("on", "date")
+        ),
+        QuizQuestion(
+            id = "egi5_u121_q3",
+            bookId = SampleDataProvider.BOOK_EGI5,
+            unitNumber = 121,
+            type = QuestionType.MULTIPLE_CHOICE,
+            prompt = "Amy's birthday is ___ May.",
+            hint = "Bulan tanpa tanggal spesifik.",
+            options = listOf("on", "in", "at", "during"),
+            correctAnswer = "in",
+            explanationId = "Gunakan 'in' untuk nama bulan tanpa tanggal: 'in May'. Jika disertai tanggal, gunakan 'on'. Sumber: English Grammar in Use - Fifth Edition, hlm. 242–243 & 362.",
+            bookReference = BOOK_REF,
+            pageNumber = "hlm. 242–243 & 362",
+            vocabTags = listOf("in", "month")
+        ),
+        QuizQuestion(
+            id = "egi5_u121_q4",
+            bookId = SampleDataProvider.BOOK_EGI5,
+            unitNumber = 121,
+            type = QuestionType.MULTIPLE_CHOICE,
+            prompt = "My flight arrives ___ 5 o'clock in the morning.",
+            hint = "Jam spesifik memakai preposisi titik waktu.",
+            options = listOf("on", "in", "at", "by"),
+            correctAnswer = "at",
+            explanationId = "Gunakan 'at' untuk jam dan titik waktu spesifik: 'at 5 o'clock'. Sumber: English Grammar in Use - Fifth Edition, hlm. 242–243 & 362.",
+            bookReference = BOOK_REF,
+            pageNumber = "hlm. 242–243 & 362",
+            vocabTags = listOf("at", "time")
+        ),
+        QuizQuestion(
+            id = "egi5_u121_q5",
+            bookId = SampleDataProvider.BOOK_EGI5,
+            unitNumber = 121,
+            type = QuestionType.MULTIPLE_CHOICE,
+            prompt = "It rained very hard ___ the night.",
+            hint = "Merujuk pada suatu malam tertentu, bukan malam hari secara umum.",
+            options = listOf("at", "in", "on", "for"),
+            correctAnswer = "in",
+            explanationId = "Gunakan 'in the night' untuk merujuk pada suatu malam tertentu, berbeda dengan 'at night' yang berarti malam hari secara umum. Sumber: English Grammar in Use - Fifth Edition, hlm. 242–243 & 362.",
+            bookReference = BOOK_REF,
+            pageNumber = "hlm. 242–243 & 362",
+            vocabTags = listOf("in the night")
+        ),
+        QuizQuestion(
+            id = "egi5_u121_q6",
+            bookId = SampleDataProvider.BOOK_EGI5,
+            unitNumber = 121,
+            type = QuestionType.MULTIPLE_CHOICE,
+            prompt = "The office is closed ___ Wednesday afternoons.",
+            hint = "Bagian hari yang disertai nama hari.",
+            options = listOf("in", "at", "on", "by"),
+            correctAnswer = "on",
+            explanationId = "Meskipun biasanya 'in the afternoon(s)', jika disertai nama hari kita wajib menggunakan 'on': 'on Wednesday afternoons'. Sumber: English Grammar in Use - Fifth Edition, hlm. 242–243 & 362.",
+            bookReference = BOOK_REF,
+            pageNumber = "hlm. 242–243 & 362",
+            vocabTags = listOf("on", "Wednesday afternoons")
+        ),
+        QuizQuestion(
+            id = "egi5_u121_q7",
+            bookId = SampleDataProvider.BOOK_EGI5,
+            unitNumber = 121,
+            type = QuestionType.MULTIPLE_CHOICE,
+            prompt = "I don't like going out ___ night.",
+            hint = "Malam hari secara umum (tanpa 'the').",
+            options = listOf("in", "on", "at", "to"),
+            correctAnswer = "at",
+            explanationId = "Gunakan 'at night' untuk berbicara tentang malam hari secara umum. Sumber: English Grammar in Use - Fifth Edition, hlm. 242.",
+            bookReference = BOOK_REF,
+            pageNumber = "hlm. 242",
+            vocabTags = listOf("at night")
+        ),
+        QuizQuestion(
+            id = "egi5_u121_q8",
+            bookId = SampleDataProvider.BOOK_EGI5,
+            unitNumber = 121,
+            type = QuestionType.MULTIPLE_CHOICE,
+            prompt = "I'll see you ___ next Friday.",
+            hint = "Perhatikan kata 'next' sebelum hari.",
+            options = listOf("on", "in", "at", "(tanpa preposisi)"),
+            correctAnswer = "(tanpa preposisi)",
+            explanationId = "Jangan gunakan 'at', 'on', atau 'in' sebelum 'last', 'next', 'this', atau 'every': 'next Friday'. Sumber: English Grammar in Use - Fifth Edition, hlm. 242.",
+            bookReference = BOOK_REF,
+            pageNumber = "hlm. 242",
+            vocabTags = listOf("next", "no preposition")
+        ),
+        QuizQuestion(
+            id = "egi5_u121_q9",
+            bookId = SampleDataProvider.BOOK_EGI5,
+            unitNumber = 121,
+            type = QuestionType.MULTIPLE_CHOICE,
+            prompt = "The train will be leaving ___ a few minutes.",
+            hint = "Menyatakan sekian waktu dari sekarang.",
+            options = listOf("at", "in", "on", "after"),
+            correctAnswer = "in",
+            explanationId = "Gunakan 'in' + durasi waktu untuk menyatakan sekian waktu dari sekarang: 'in a few minutes'. Sumber: English Grammar in Use - Fifth Edition, hlm. 242.",
+            bookReference = BOOK_REF,
+            pageNumber = "hlm. 242",
+            vocabTags = listOf("in", "duration")
+        ),
+        QuizQuestion(
+            id = "egi5_u121_q10",
+            bookId = SampleDataProvider.BOOK_EGI5,
+            unitNumber = 121,
+            type = QuestionType.MULTIPLE_CHOICE,
+            prompt = "I'm busy ___ the moment. Can I call you back?",
+            hint = "Ungkapan tetap untuk 'saat ini'.",
+            options = listOf("in", "on", "at", "by"),
+            correctAnswer = "at",
+            explanationId = "Gunakan 'at the moment' (juga 'at present', 'at the minute', 'at this time') untuk menyatakan 'saat ini'. Sumber: English Grammar in Use - Fifth Edition, hlm. 242.",
+            bookReference = BOOK_REF,
+            pageNumber = "hlm. 242",
+            vocabTags = listOf("at the moment")
+        ),
+        QuizQuestion(
+            id = "egi5_u121_q11",
+            bookId = SampleDataProvider.BOOK_EGI5,
+            unitNumber = 121,
+            type = QuestionType.MULTIPLE_CHOICE,
+            prompt = "We usually exchange gifts ___ Christmas, and visit family ___ Christmas Day.",
+            hint = "Bandingkan periode Natal dengan hari Natal yang spesifik.",
+            options = listOf(
+                "at ... on",
+                "on ... at",
+                "in ... on",
+                "at ... in"
+            ),
+            correctAnswer = "at ... on",
+            explanationId = "Gunakan 'at Christmas' (periode liburan Natal), tetapi 'on Christmas Day' karena merujuk pada satu hari tertentu. Sumber: English Grammar in Use - Fifth Edition, hlm. 242.",
+            bookReference = BOOK_REF,
+            pageNumber = "hlm. 242",
+            vocabTags = listOf("at Christmas", "on Christmas Day")
+        ),
+        QuizQuestion(
+            id = "egi5_u121_q12",
+            bookId = SampleDataProvider.BOOK_EGI5,
+            unitNumber = 121,
+            type = QuestionType.MULTIPLE_CHOICE,
+            prompt = "The course begins ___ 7 January and ends sometime ___ April.",
+            hint = "Tanggal spesifik diikuti bulan tanpa tanggal.",
+            options = listOf(
+                "in ... on",
+                "on ... in",
+                "at ... in",
+                "on ... at"
+            ),
+            correctAnswer = "on ... in",
+            explanationId = "Gunakan 'on' untuk tanggal ('on 7 January') dan 'in' untuk bulan ('in April'). Sumber: English Grammar in Use - Fifth Edition, hlm. 242–243 & 362.",
+            bookReference = BOOK_REF,
+            pageNumber = "hlm. 242–243 & 362",
+            vocabTags = listOf("on", "in")
+        ),
+        QuizQuestion(
+            id = "egi5_u121_q13",
+            bookId = SampleDataProvider.BOOK_EGI5,
+            unitNumber = 121,
+            type = QuestionType.MULTIPLE_CHOICE,
+            prompt = "I learnt to drive ___ four weeks.",
+            hint = "Menyatakan lama pengerjaan hingga tuntas.",
+            options = listOf("at", "on", "in", "by"),
+            correctAnswer = "in",
+            explanationId = "Gunakan 'in' + durasi waktu untuk menyatakan berapa lama waktu yang dibutuhkan menyelesaikan sesuatu: 'in four weeks'. Sumber: English Grammar in Use - Fifth Edition, hlm. 242.",
+            bookReference = BOOK_REF,
+            pageNumber = "hlm. 242",
+            vocabTags = listOf("in", "duration")
+        ),
+        QuizQuestion(
+            id = "egi5_u121_q14",
+            bookId = SampleDataProvider.BOOK_EGI5,
+            unitNumber = 121,
+            type = QuestionType.MULTIPLE_CHOICE,
+            prompt = "My brother likes to stay home and relax ___ the weekend.",
+            hint = "Bentuk standar British English untuk akhir pekan.",
+            options = listOf("at", "in", "to", "for"),
+            correctAnswer = "at",
+            explanationId = "Dalam British English digunakan 'at the weekend / at weekends' (dalam US English: 'on the weekend'). Sumber: English Grammar in Use - Fifth Edition, hlm. 242.",
+            bookReference = BOOK_REF,
+            pageNumber = "hlm. 242",
+            vocabTags = listOf("at the weekend")
+        ),
+        QuizQuestion(
+            id = "egi5_u121_q15",
+            bookId = SampleDataProvider.BOOK_EGI5,
+            unitNumber = 121,
+            type = QuestionType.MULTIPLE_CHOICE,
+            prompt = "Which sentence is INCORRECT?",
+            hint = "Cari kalimat yang salah menambahkan preposisi sebelum last/next/this/every.",
+            options = listOf(
+                "They got married last June.",
+                "They got married in last June.",
+                "We arrived at midnight.",
+                "She always visits us on New Year's Day."
+            ),
+            correctAnswer = "They got married in last June.",
+            explanationId = "Jangan gunakan 'in' sebelum 'last June'. Kalimat yang benar adalah 'They got married last June.' Sumber: English Grammar in Use - Fifth Edition, hlm. 242.",
+            bookReference = BOOK_REF,
+            pageNumber = "hlm. 242",
+            vocabTags = listOf("last", "no preposition")
+        ),
+
+        // --- 15 FILL IN THE BLANK ---
+        QuizQuestion(
+            id = "egi5_u121_q16",
+            bookId = SampleDataProvider.BOOK_EGI5,
+            unitNumber = 121,
+            type = QuestionType.FILL_IN_BLANK,
+            prompt = "Complete with at, on, or in: Mozart was born in Salzburg ___ 1756.",
+            hint = "Tahun memakai preposisi periode panjang.",
+            correctAnswer = "in",
+            explanationId = "Gunakan 'in' untuk tahun: 'in 1756'. Sumber: English Grammar in Use - Fifth Edition, hlm. 242–243 & 362.",
+            bookReference = BOOK_REF,
+            pageNumber = "hlm. 242–243 & 362",
+            vocabTags = listOf("in")
+        ),
+        QuizQuestion(
+            id = "egi5_u121_q17",
+            bookId = SampleDataProvider.BOOK_EGI5,
+            unitNumber = 121,
+            type = QuestionType.FILL_IN_BLANK,
+            prompt = "Complete with at, on, or in: I've been invited to a wedding ___ 14 February.",
+            hint = "Tanggal spesifik.",
+            correctAnswer = "on",
+            explanationId = "Gunakan 'on' untuk tanggal: 'on 14 February'. Sumber: English Grammar in Use - Fifth Edition, hlm. 242–243 & 362.",
+            bookReference = BOOK_REF,
+            pageNumber = "hlm. 242–243 & 362",
+            vocabTags = listOf("on")
+        ),
+        QuizQuestion(
+            id = "egi5_u121_q18",
+            bookId = SampleDataProvider.BOOK_EGI5,
+            unitNumber = 121,
+            type = QuestionType.FILL_IN_BLANK,
+            prompt = "Complete with at, on, or in: Amy's birthday is ___ May.",
+            hint = "Nama bulan saja.",
+            correctAnswer = "in",
+            explanationId = "Gunakan 'in' untuk nama bulan: 'in May'. Sumber: English Grammar in Use - Fifth Edition, hlm. 242–243 & 362.",
+            bookReference = BOOK_REF,
+            pageNumber = "hlm. 242–243 & 362",
+            vocabTags = listOf("in")
+        ),
+        QuizQuestion(
+            id = "egi5_u121_q19",
+            bookId = SampleDataProvider.BOOK_EGI5,
+            unitNumber = 121,
+            type = QuestionType.FILL_IN_BLANK,
+            prompt = "Complete with at, on, or in: The bus leaves ___ 11.45.",
+            hint = "Jam spesifik.",
+            correctAnswer = "at",
+            explanationId = "Gunakan 'at' untuk jam: 'at 11.45'. Sumber: English Grammar in Use - Fifth Edition, hlm. 242.",
+            bookReference = BOOK_REF,
+            pageNumber = "hlm. 242",
+            vocabTags = listOf("at")
+        ),
+        QuizQuestion(
+            id = "egi5_u121_q20",
+            bookId = SampleDataProvider.BOOK_EGI5,
+            unitNumber = 121,
+            type = QuestionType.FILL_IN_BLANK,
+            prompt = "Complete with at, on, or in: It rained very hard ___ the night.",
+            hint = "Suatu malam tertentu (ada 'the').",
+            correctAnswer = "in",
+            explanationId = "Gunakan 'in the night' untuk suatu malam tertentu. Sumber: English Grammar in Use - Fifth Edition, hlm. 242–243 & 362.",
+            bookReference = BOOK_REF,
+            pageNumber = "hlm. 242–243 & 362",
+            vocabTags = listOf("in the night")
+        ),
+        QuizQuestion(
+            id = "egi5_u121_q21",
+            bookId = SampleDataProvider.BOOK_EGI5,
+            unitNumber = 121,
+            type = QuestionType.FILL_IN_BLANK,
+            prompt = "Complete with at, on, or in: I was woken up by a noise ___ the night.",
+            hint = "Malam tertentu saat tidur.",
+            correctAnswer = "in",
+            explanationId = "'in the night' dipakai ketika membicarakan peristiwa pada satu malam tertentu. Sumber: English Grammar in Use - Fifth Edition, hlm. 242.",
+            bookReference = BOOK_REF,
+            pageNumber = "hlm. 242",
+            vocabTags = listOf("in the night")
+        ),
+        QuizQuestion(
+            id = "egi5_u121_q22",
+            bookId = SampleDataProvider.BOOK_EGI5,
+            unitNumber = 121,
+            type = QuestionType.FILL_IN_BLANK,
+            prompt = "Complete with at, on, or in: The office is closed ___ Wednesday afternoons.",
+            hint = "Bagian hari disertai nama hari.",
+            correctAnswer = "on",
+            explanationId = "Gunakan 'on' saat bagian hari diikuti/didahului nama hari: 'on Wednesday afternoons'. Sumber: English Grammar in Use - Fifth Edition, hlm. 242–243 & 362.",
+            bookReference = BOOK_REF,
+            pageNumber = "hlm. 242–243 & 362",
+            vocabTags = listOf("on")
+        ),
+        QuizQuestion(
+            id = "egi5_u121_q23",
+            bookId = SampleDataProvider.BOOK_EGI5,
+            unitNumber = 121,
+            type = QuestionType.FILL_IN_BLANK,
+            prompt = "Complete with at, on, or in: My flight arrives at 5 o'clock ___ the morning.",
+            hint = "Bagian hari tanpa nama hari.",
+            correctAnswer = "in",
+            explanationId = "Gunakan 'in the morning' jika tidak disertai nama hari atau tanggal. Sumber: English Grammar in Use - Fifth Edition, hlm. 242–243 & 362.",
+            bookReference = BOOK_REF,
+            pageNumber = "hlm. 242–243 & 362",
+            vocabTags = listOf("in the morning")
+        ),
+        QuizQuestion(
+            id = "egi5_u121_q24",
+            bookId = SampleDataProvider.BOOK_EGI5,
+            unitNumber = 121,
+            type = QuestionType.FILL_IN_BLANK,
+            prompt = "Complete with at, on, or in: I usually watch the sunset ___ sunset with my friends.",
+            hint = "Titik waktu spesifik dalam sehari.",
+            correctAnswer = "at",
+            explanationId = "Gunakan 'at' untuk titik waktu spesifik seperti 'at sunset', 'at midnight', 'at midday', dan 'at lunchtime'. Sumber: English Grammar in Use - Fifth Edition, hlm. 242.",
+            bookReference = BOOK_REF,
+            pageNumber = "hlm. 242",
+            vocabTags = listOf("at sunset")
+        ),
+        QuizQuestion(
+            id = "egi5_u121_q25",
+            bookId = SampleDataProvider.BOOK_EGI5,
+            unitNumber = 121,
+            type = QuestionType.FILL_IN_BLANK,
+            prompt = "Complete with at, on, or in: We always go skiing ___ winter.",
+            hint = "Musim adalah periode waktu panjang.",
+            correctAnswer = "in",
+            explanationId = "Gunakan 'in' untuk musim: 'in winter', 'in summer'. Sumber: English Grammar in Use - Fifth Edition, hlm. 242.",
+            bookReference = BOOK_REF,
+            pageNumber = "hlm. 242",
+            vocabTags = listOf("in winter")
+        ),
+        QuizQuestion(
+            id = "egi5_u121_q26",
+            bookId = SampleDataProvider.BOOK_EGI5,
+            unitNumber = 121,
+            type = QuestionType.FILL_IN_BLANK,
+            prompt = "Complete with at, on, or in: What are you doing ___ the moment?",
+            hint = "Frasa tetap untuk 'saat ini'.",
+            correctAnswer = "at",
+            explanationId = "Frasa tetap 'at the moment' berarti 'saat ini'. Sumber: English Grammar in Use - Fifth Edition, hlm. 242.",
+            bookReference = BOOK_REF,
+            pageNumber = "hlm. 242",
+            vocabTags = listOf("at the moment")
+        ),
+        QuizQuestion(
+            id = "egi5_u121_q27",
+            bookId = SampleDataProvider.BOOK_EGI5,
+            unitNumber = 121,
+            type = QuestionType.FILL_IN_BLANK,
+            prompt = "Complete with at, on, or in: They both spoke ___ the same time.",
+            hint = "Ungkapan tetap: 'pada waktu yang sama'.",
+            correctAnswer = "at",
+            explanationId = "Gunakan 'at the same time' (= pada waktu yang sama). Sumber: English Grammar in Use - Fifth Edition, hlm. 242.",
+            bookReference = BOOK_REF,
+            pageNumber = "hlm. 242",
+            vocabTags = listOf("at the same time")
+        ),
+        QuizQuestion(
+            id = "egi5_u121_q28",
+            bookId = SampleDataProvider.BOOK_EGI5,
+            unitNumber = 121,
+            type = QuestionType.FILL_IN_BLANK,
+            prompt = "Complete with at, on, or in: The train will be leaving ___ a few minutes.",
+            hint = "Sekian waktu dari sekarang.",
+            correctAnswer = "in",
+            explanationId = "Gunakan 'in' + durasi untuk menyatakan 'dalam sekian waktu dari sekarang'. Sumber: English Grammar in Use - Fifth Edition, hlm. 242.",
+            bookReference = BOOK_REF,
+            pageNumber = "hlm. 242",
+            vocabTags = listOf("in")
+        ),
+        QuizQuestion(
+            id = "egi5_u121_q29",
+            bookId = SampleDataProvider.BOOK_EGI5,
+            unitNumber = 121,
+            type = QuestionType.FILL_IN_BLANK,
+            prompt = "Complete with at, on, or in: That building was built ___ the 20th century.",
+            hint = "Abad adalah periode panjang.",
+            correctAnswer = "in",
+            explanationId = "Gunakan 'in' untuk abad dan dekade: 'in the 20th century', 'in the 1990s'. Sumber: English Grammar in Use - Fifth Edition, hlm. 242.",
+            bookReference = BOOK_REF,
+            pageNumber = "hlm. 242",
+            vocabTags = listOf("in")
+        ),
+        QuizQuestion(
+            id = "egi5_u121_q30",
+            bookId = SampleDataProvider.BOOK_EGI5,
+            unitNumber = 121,
+            type = QuestionType.FILL_IN_BLANK,
+            prompt = "Complete with at, on, or in: We always have a big dinner ___ my birthday.",
+            hint = "Hari spesial / ulang tahun.",
+            correctAnswer = "on",
+            explanationId = "Gunakan 'on' untuk hari spesifik termasuk 'on my birthday' dan 'on New Year's Day'. Sumber: English Grammar in Use - Fifth Edition, hlm. 242.",
+            bookReference = BOOK_REF,
+            pageNumber = "hlm. 242",
+            vocabTags = listOf("on my birthday")
+        )
+    )
+}
